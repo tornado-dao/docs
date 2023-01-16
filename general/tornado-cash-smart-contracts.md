@@ -167,26 +167,15 @@
 
 * Tornado Cash core code:
 
-{% embed url="https://github.com/tornadocash/tornado-core" %}
 
 * Tornado Cash Command Line to make transactions in the protocol:
 
-{% embed url="https://github.com/tornadocash/tornado-cli" %}
-
 * To become a relayer for Tornado Cash:
-
-{% embed url="https://github.com/tornadocash/tornado-relayer" %}
 
 * Minified web UI for Tornado Cash protocol:
 
-{% embed url="https://github.com/tornadocash/ui-minified" %}
-
 * All about the TORN token:
 
-{% embed url="https://github.com/tornadocash/torn-token" %}
-
 * All about the anonymity mining program (this program has ended mid-December 2021):
-
-{% embed url="https://github.com/tornadocash/tornado-anonymity-mining" %}
 
 _Written by_ [_@ayefda_](https://torn.community/u/ayefda) _&_ [_@bt11ba_](https://torn.community/u/bt11ba/)

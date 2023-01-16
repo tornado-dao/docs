@@ -2,8 +2,6 @@
 
 Tornado Cash protocol can be launched locally on your computer through a minified User Interface version made available by the core developers team.
 
-{% embed url="https://github.com/tornadocash/ui-minified" %}
-
 ### Step #1: Clone the Github repository on your computer
 
 By opening your Command Line Interface, you can run the following commands to, first, clone the repository, then go inside the newly copied folder:

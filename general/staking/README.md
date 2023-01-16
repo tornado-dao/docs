@@ -22,15 +22,11 @@ In a nutshell, for each withdrawal through the relayer method, the chosen relaye
 
 The first option to stake is the usual URL for Tornado Cash. This has been available since February 2022. You will find a step-by-step tutorial here.
 
-{% content-ref url="tornado-cash.md" %}
 [tornado-cash.md](tornado-cash.md)
-{% endcontent-ref %}
 
 #### 2. Altornado
 
 An alternative option to stake $TORN has been brought by the community. The need for a staking UI and in the long run, the necessity for a Tornado Cash full **alternative UI** made this happen. Altornado provides the community with an intuitive and rich user experience, using the same Tornado Cash contracts.\
 You will always have information about your wallet as well as information about your future rewards depending on the amount you want to stake.
 
-{% content-ref url="altornado.md" %}
 [altornado.md](altornado.md)
-{% endcontent-ref %}

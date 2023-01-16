@@ -38,8 +38,6 @@ The formula for designating a relayer is as follows:
 
 The first concrete step is to run the Tornado Cash Relayer software for Ethereum Mainnet on your computer. All steps are outlined in the protocol's github. To complete this task successfully, you will have to carefully follow [these instructions](https://github.com/tornadocash/tornado-relayer#deploy-with-docker-compose).
 
-{% embed url="https://github.com/tornadocash/tornado-relayer#deploy-with-docker-compose" %}
-
 Once completed, you will need to insert your url in the input box.
 
 ![](<../.gitbook/assets/2 (1).png>)

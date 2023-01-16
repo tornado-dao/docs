@@ -56,14 +56,10 @@ Tornado.cash is best understood as having two separate major components.
 
 The core deposit circuit is what most users interact with, proving that a user has created a commitment representing the deposit of some corresponding asset denomination, that they haven't yet withdrawn that asset, and that they know the secret that they supplied when generating the initial commitment.
 
-{% content-ref url="core-deposit-circuit.md" %}
 [core-deposit-circuit.md](core-deposit-circuit.md)
-{% endcontent-ref %}
 
 #### Anonymity Mining
 
 The anonymity mining circuits form the basis for the Anonymity Mining program, which incentivizes users to leave their deposits in the contract for longer periods of time, so as to ensure that the Tornado.cash deposit pools maintain a large number of active deposits (thus increasing [k-anonymity](https://en.wikipedia.org/wiki/K-anonymity) for other users).
 
-{% content-ref url="anonymity-mining/" %}
 [anonymity-mining](anonymity-mining/)
-{% endcontent-ref %}
