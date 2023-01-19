@@ -10,10 +10,8 @@
 * [Governance](general/governance.md)
 * [Staking](general/staking/README.md)
   * [Tornado Cash](general/staking/tornado-cash.md)
-  * [Altornado](general/staking/altornado.md)
-* [How to add or remove liquidity on Uniswap v2](general/how-to-add-or-remove-liquidity-on-uniswapv2.md)
 * [How to become a relayer?](general/how-to-become-a-relayer.md)
-* [Community Involvement](general/community-involvement.md)
+* [Community involvement](general/community-involvement.md)
 * [Tornado Cash smart contracts](general/tornado-cash-smart-contracts.md)
 * [Minified UI hosted locally](general/minified-ui-hosted-locally.md)
 

@@ -54,7 +54,7 @@ Tornado Cash is represented by it's community, collaboration is facilitated thro
 
 All protocol related code is open-source and is published to two independent git instances:
  
-* [Community git](https://development.tornadocash.community): latest community maintained sources.
+* [Community git](https://development.tornadocash.community): store of the latest community maintained repositories.
 * [Github](https://github.com/tornadocash): public archive after the OFAC sanctions.
 
 The existence of zero knowledge in the protocol was based **on open-source research authored by ZCash**. To implement a zero knowledge scheme, [a trusted setup is required](https://tornado-cash.medium.com/tornado-cash-trusted-setup-ceremony-b846e1e00be1), which is essentially a store of random data from various sources defining robustness in generation of proving and verifying keys. Which successfully occured for the protocol on [May 2020 with 1114 contributions](https://tornado-cash.medium.com/the-biggest-trusted-setup-ceremony-in-the-world-3c6ab9c8fffa). This significant number of contributors makes it implausible to compromise the protocol by faking zero-knowledge proofs.
