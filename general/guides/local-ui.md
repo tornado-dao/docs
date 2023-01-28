@@ -1,4 +1,4 @@
-# Minified UI Hosted Locally
+# Local UI deployment
 
 Tornado Cash protocol can be launched locally on your computer through a minified User Interface version made available by the core developers team.
 
