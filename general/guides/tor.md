@@ -38,28 +38,23 @@ Go there: [https://metamask.io/download/](https://metamask.io/download/)
 
 First, click on `Install Metamask for Firefox`.
 
-![](../.gitbook/assets/metamaskhome.png)
+![](/.gitbook/assets/metamaskhome.png)
 
 Click on `Add`.
 
-![](../.gitbook/assets/addmetamask.png)
+![](/.gitbook/assets/addmetamask.png)
 
 Allow addons.mozilla.org to install an add-on by clicking on `Continue to Installation`.
 
-![](../.gitbook/assets/downloadinstall.png)
+![](/.gitbook/assets/downloadinstall.png)
 
 Confirm that you allow this extention to run in Private Windows, then click on `Okay`.
 
-![](../.gitbook/assets/allowprivateclickokay.png)
+![](/.gitbook/assets/allowprivateclickokay.png)
 
 Then, you can add Metamask to your toolbar, by doing a right click on it and dragging Metamask icon to your toolbar.
 
-![](../.gitbook/assets/metamaskicon\(1\).gif)
+![](</.gitbook/assets/metamaskicon(1).gif>)
 
 ### Step **#4 - Enjoy your privacy** :sunglasses:****
 
-You can now use [Tornado Cash Classic](https://tornadocash.eth.link) or [Tornado Cash Nova](https://nova.tornadocash.eth.link) with TOR.
-
-
-
-_Written by_ [_**@bt11ba**_](https://torn.community/u/bt11ba/)

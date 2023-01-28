@@ -25,7 +25,7 @@ As mentioned above, the process to lock TORN tokens has remained unchanged.
 * Once the approval is confirmed, you can chose the amount of token to lock, then click on **`Lock`**
 * All you have to do after that is to confirm the transaction in your wallet & wait for the confirmation to come through
 
-![](../../.gitbook/assets/c05e5a1813edad280544b627b24002dc8d5adcf2.png)
+![](/.gitbook/assets/c05e5a1813edad280544b627b24002dc8d5adcf2.png)
 
 ### How to Claim Your Staking Reward ?
 
@@ -33,10 +33,10 @@ Now that your TORN tokens have stayed nice & warm locked in the governance contr
 
 As soon as you log in the page, you will be able to see your staking reward at the top, just waiting for you to collect it 💰
 
-![](../../.gitbook/assets/head.png)
+![](/.gitbook/assets/head.png)
 
 * Click **`Manage`** -> **`Claim`** tab -> **`Claim`** _button._
 
-![](<../../.gitbook/assets/claim (1).png>)
+![](</.gitbook/assets/claim (1).png>)
 
 ##

@@ -97,8 +97,7 @@ Once you are logged in with your address & your account is set up, you can downl
 
 ![](https://i.imgur.com/F2Scf8w.png)
 
-To obtain full privacy, the same good practices that were recommended for traditional Tornado Cash pools are still required. _You can find guidelines to maintain privacy in the protocol’s documentation:_ [_Tips to remain anonymous_](../general/tips-to-remain-anonymous.md) _&_ [_More anonymity tips_](more-anonymity-tips.md)_._
+To obtain full privacy, the same good practices that were recommended for traditional Tornado Cash pools are still required. _You can find guidelines to maintain privacy in the protocol’s documentation:_ [_Tips to remain anonymous_](../guides/opsec.md) _&_ [_More anonymity tips_](anonymity-tips.md)_._
 
 \_\_
 
-_Written by_ [_@ayefda_](https://torn.community/u/ayefda)

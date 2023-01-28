@@ -83,7 +83,3 @@ For more information on anonymity mining, seek the following resources:
 * [Tornado.Cash governance proposal article](https://tornado-cash.medium.com/tornado-cash-governance-proposal-a55c5c7d0703)
 * [Tornado.Cash anonymity mining optimisation article](https://tornado-cash.medium.com/gas-price-claimed-anonymity-mining-a-victim-but-now-everyone-can-claim-ap-5441aaa32a1a)
 * [Anonymity mining explained (technical)](https://torn.community/t/anonymity-mining-technical-overview/15)
-
-_Regards to_ [_@sockawoo_](https://torn.community/u/sockawoo) _and_ [_@ethdev_](https://torn.community/u/ethdev) _for assisting in peer-reviewing_
-
-_Written by_ [_**@xgozzy**_](https://torn.community/u/xgozzy/summary)\_\_

@@ -40,7 +40,7 @@ The first concrete step is to run the Tornado Cash Relayer software for Ethereum
 
 Once completed, you will need to insert your url in the input box.
 
-![](<../.gitbook/assets/2 (1).png>)
+![](</.gitbook/assets/2 (1).png>)
 
 {% hint style="warning" %}
 It is strongly recommended that you use your own RPC nodes. Instructions on how to run full nodes can be found [here](https://github.com/feshchenkod/rpc-nodes).
@@ -82,7 +82,7 @@ Tornado Cash Nova uses its own version of the software. If you wish to become a 
 | ------------------- |
 | gnosis-nova.xxx.eth |
 
-![](../.gitbook/assets/3.png)
+![](/.gitbook/assets/3.png)
 
 ### **4. Set Up Workers**
 
@@ -108,14 +108,10 @@ The collected fees are subsequently distributed among DAO members with locked TO
 Your staked TORN amount is not claimable, and it is non-refundable.
 {% endhint %}
 
-![](../.gitbook/assets/5.png)
+![](/.gitbook/assets/5.png)
 
 ### 6. Summary: Final Verification & Registration
 
 Last but not least, we advise you to **double-check all information** displayed in the Summary before registering.
 
-![](../.gitbook/assets/6.png)
-
-_Welcome to the relayer team! Thanks to you, privacy can be better respected_ 💚
-
-_Written by_ [_**@bt11ba**_](https://torn.community/u/bt11ba/) _&_ [_**@ayefda**_](https://torn.community/u/ayefda)
+![](/.gitbook/assets/6.png)

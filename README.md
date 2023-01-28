@@ -1,6 +1,6 @@
 # Introduction to Tornado Cash
 
-![](.gitbook/assets/image.png)
+![](/.gitbook/assets/image.png)
 
 Tornado Cash is a **non-custodial** **privacy protocol** allowing **permissionless** shielded transactions on Ethereum and derivative networks. Tornado Cash is not a mixer, as assets are never commingled due to the presence of zero knowledge cryptography.
 
@@ -42,7 +42,7 @@ Nework deployments:
 * **Arbitrum One**
 	* **ETH** (Ethereum)
 
-![](.gitbook/assets/logos.png)
+![](/.gitbook/assets/logos.png)
 
 Until December 2021, governance enabled "anonymity mining" - a mechanism to incentivise proactive usage of selected anonymity sets to compliment pool entropy, allowing depositors to earn the native governance token (**TORN**). 
 

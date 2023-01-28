@@ -7,7 +7,7 @@ This principle remains the same for Tornado Cash Nova. As for traditional fixed 
 * The “Funding” process,
 * The “Withdrawing” process.
 
-## Funding Process <a href="#funding-process" id="funding-process"></a>
+## Funding Process 
 
 The great novelty compared to traditional Tornado Cash pools is that **deposited amounts are no longer predefined.** Users can choose a customized amount within the capacity of their wallet balance.
 
@@ -15,7 +15,7 @@ Therefore, if you want to put 0.4 ETH in the pool, you can do it all at once rat
 
 ![](https://i.imgur.com/rqmzdgG.gif)
 
-### How Does It Work? <a href="#how-does-it-work" id="how-does-it-work"></a>
+### How Does It Work? 
 
 #### **The First Deposit 💰**
 
@@ -74,4 +74,3 @@ Daily limits on token exits (bridging tokens from Gnosis Chain to Ethereum) have
 For more information about the daily limits please visit Gnosis Chain documentation:
 https://developers.gnosischain.com/for-users/bridges/bridge-daily-limits
 
-_Written by_ [_@ayefda_](https://torn.community/u/ayefda)

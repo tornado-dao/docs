@@ -10,7 +10,7 @@ description: >-
 
 To connect your wallet to Tornado Cash, you have two options: You can either click on **Connect** on the main page of Tornado Cash, _directly after selecting your deposit amount._
 
-![Connecting via the home page](<.gitbook/assets/which.gif>)
+![Connecting via the home page](.gitbook/assets/which.gif)
 
 You can also click on **Settings** on the top right of the page then click on **Connect your wallet.**&#x20;
 
@@ -18,9 +18,7 @@ You can also click on **Settings** on the top right of the page then click on **
 
 We recommend you to use Metamask since it is currently the most reliable and stable wallet.
 
-## **Metamask wallet**
-
-If you have a Metamask wallet, you have to make sure you **already have the extensions installed** on your browser. _If you don't know how to install it, you can check this_ [_tutorial_](https://docs.tornado.cash/general/how-to-use-tornado-cash-with-tor#step-3-install-metamask) _before the next step._ &#x20;
+## **Metamask**
 
 1. Once you have the extension installed, click on **Connect**.
 2. A pop up page will open up asking if you wish to connect your wallet to Tornado Cash.&#x20;
