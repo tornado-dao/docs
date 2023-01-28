@@ -1,4 +1,4 @@
-# Community involvement
+# Community
 
 In a Decentralized Autonomous Organization (DAO), community involvement dictates the forward motion of the organization through governance proposals. These requests can often relate to protocol development but can be more abstract to such contexts of remuneration, economic strategising or accelerating funding of public goods.
 
@@ -13,7 +13,7 @@ _For more information on_ [_how governance works._](governance.md)
 
 ## How to get involved?
 
-*Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts. Please understand the laws in your jurastiction*
+> *Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts. Please understand the laws in your jurastiction*
 
 Join the community on one or more of the social portals and start seeking where you can help make a difference, active areas of assistence required are:
 
