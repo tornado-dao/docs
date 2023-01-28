@@ -2,7 +2,7 @@
 
 ## General
 
-* [Introduction to Tornado Cash](README.md)
+* [Introduction](README.md)
 * [How does it work?](general/how-does-it-work.md)
 * [TORN](general/token/index.md)
 * [Governance](general/community/governance.md)
@@ -11,6 +11,7 @@
 
 ## Guides
 
+* [Usage post-censorship](general/guides/post-censorship.md)
 * [How to become a relayer?](general/guides/relayer.md)
 * [Local UI deployment](general/guides/local-ui.md)
 * [Tips to remain anonymous](general/guides/opsec.md)
@@ -20,6 +21,9 @@
 
 * [How to connect your wallet](tornado-cash-classic/connect-wallet.md)
 * [Deposit / Withdraw](tornado-cash-classic/deposit-withdraw.md)
+
+# &nbsp;
+
 * [Circuits](circuits/README.md)
   * [Core](circuits/core-deposit-circuit.md)
   * [Anonymity Mining](circuits/anonymity-mining/README.md)
@@ -37,3 +41,4 @@
 
 * [Compliance tool](general/resources/compliance-tool.md)
 * [Analytics](general/resources/analytics.md)
+* [Deployments](general/deployments.md)

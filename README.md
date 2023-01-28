@@ -22,13 +22,25 @@ Since June 2021, the smart contracts **have also been deployed on other side-cha
 
 Nework deployments:
 
-* **Ethereum** : **ETH** (Ethereum), **DAI** (Dai), **cDAI** (Compound Dai), **USDC** (USD Coin), **USDT** (Tether) & **WBTC** (Wrapped Bitcoin),
-* **Binance Smart Chain**: **BNB** (Binance Coin),
-* **Polygon**: **MATIC** (Polygon),
-* **Gnosis Chain (former xDAI Chain)**: **xDAI** (xDai),
-* **Avalanche**: **AVAX** (Avalanche),
-* **Optimism**, as a Layer-2 for **ETH** (Ethereum),
-* **Arbitrum One**, as a Layer-2 **ETH** (Ethereum).
+* **Ethereum** 
+	* **ETH** (Ethereum)
+	* **DAI** (Dai) 
+	* **cDAI** (Compound Dai)
+	* **USDC** (USD Coin)
+	* **USDT** (Tether)
+	* **WBTC** (Wrapped Bitcoin)
+* **Binance Smart Chain**
+	* **BNB** (Binance Coin)
+* **Polygon**
+	* **MATIC** (Polygon)
+* **Gnosis Chain (formerly xDAI)**
+	* **xDAI** (xDai)
+* **Avalanche**
+	* **AVAX** (Avalanche)
+* **Optimism**
+	* **ETH** (Ethereum)
+* **Arbitrum One**
+	* **ETH** (Ethereum)
 
 ![](.gitbook/assets/logos.png)
 

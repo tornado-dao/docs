@@ -163,19 +163,3 @@
 | Poseidon 3           | [0xd82ed8786d7c69dc7e052f7a542ab047971e73d2](https://etherscan.io/address/0xd82ed8786d7c69dc7e052f7a542ab047971e73d2) |
 | Gitcoin Grants       | [0xdd4c48c0b24039969fc16d1cdf626eab821d3384](https://etherscan.io/address/0xdd4c48c0b24039969fc16d1cdf626eab821d3384) |
 
-## GitHub links
-
-* Tornado Cash core code:
-
-
-* Tornado Cash Command Line to make transactions in the protocol:
-
-* To become a relayer for Tornado Cash:
-
-* Minified web UI for Tornado Cash protocol:
-
-* All about the TORN token:
-
-* All about the anonymity mining program (this program has ended mid-December 2021):
-
-_Written by_ [_@ayefda_](https://torn.community/u/ayefda) _&_ [_@bt11ba_](https://torn.community/u/bt11ba/)
