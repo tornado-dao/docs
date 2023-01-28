@@ -1,13 +1,8 @@
-# Fund & Withdraw on Nova
+# Deposit and withdrawing
 
-Tornado Cash works by breaking the on-chain link between source & destination addresses. To do so, the protocol needs tokens to be deposited in a pool from one address, then to be withdrawn through another address.
+Tornado Cash works by breaking the on-chain link between source & destination addresses. To do so, the protocol needs tokens to be deposited in a pool from one address, then to be withdrawn through another address. This principle remains the same for Tornado Cash Nova.
 
-This principle remains the same for Tornado Cash Nova. As for traditional fixed amount pools, these two actions are core to the efficiency of the tool:
-
-* The “Funding” process,
-* The “Withdrawing” process.
-
-## Funding Process 
+## Depositing  
 
 The great novelty compared to traditional Tornado Cash pools is that **deposited amounts are no longer predefined.** Users can choose a customized amount within the capacity of their wallet balance.
 
@@ -15,9 +10,9 @@ Therefore, if you want to put 0.4 ETH in the pool, you can do it all at once rat
 
 ![](https://i.imgur.com/rqmzdgG.gif)
 
-### How Does It Work? 
+### How does it work? 
 
-#### **The First Deposit 💰**
+#### **The first deposit 💰**
 
 * The first step is to log in Tornado Cash Nova through a Metamask account.
 * Your account is not set yet (button `Set up account` available on the top right corner). To set up your account, you can either:
@@ -29,7 +24,7 @@ When you log in, the `Recipient address` is filled by default with your logged-i
 
 If you set a new account, you will be able to log into the pool later, check your Tornado shielded balance or receive shielded transfers by using either your shielded address or shielded key.
 
-_All information about how to use these elements to log in or where to find your shielded key are available on_ [logging-in-tornado-cash-nova.md](logging-in-tornado-cash-nova.md "mention")_._
+_All information about how to use these elements to log in or where to find your shielded key are available on_ [logging-in-tornado-cash-nova.md](connect-wallet.md "mention")_._
 
 #### **The following deposits 💸**
 
@@ -40,7 +35,7 @@ By logging into the pool with your shielded address / key, you can deposit your 
 ⚠️ Since it is a beta version, deposits are currently limited to 1 ETH/transaction.\
 However, if the community wishes to increase this limit, the 1 ETH cap amount can always be changed through a governance proposal.
 
-## Withdrawing Process <a href="#withdrawing-process" id="withdrawing-process"></a>
+## Withdrawing 
 
 ![](https://i.imgur.com/qn9eJXS.gif)
 
@@ -49,7 +44,7 @@ To withdraw funds from the Nova pool, you can either:
 * choose from a set of four predetermined amounts (0.1, 0.3, 0.5 & 1 ETH),
 * choose a completely customized amount by going through the button `Set custom`.
 
-### Custom Option For Withdrawal <a href="#custom-option-for-withdrawal" id="custom-option-for-withdrawal"></a>
+### Custom amount when withdrawing 
 
 **The custom option should only be chosen with full knowledge of the following facts and in complete confidence in your actions.**
 
@@ -62,9 +57,9 @@ Indeed, depending on the chosen amount, a connection might be deduced between yo
 
 _For instance, a deposit of 0.42 ETH can be linked to a withdrawal of exactly 0.42 ETH or two times 0.21 ETH, which might compromise anonymity. However, with a withdrawal of 0.391 ETH, privacy is better preserved as there is no obvious link between the 0.42 & 0.391 amounts._
 
-### Transactions through Gnosis Chain (L2) <a href="#transctions-through-gnosis-chain-l2" id="transctions-through-gnosis-chain-l2"></a>
+### Transactions through Gnosis Chain (L2)
 
-For cheaper transactions, Gnosis Chain (former xDAI Chain) is used as a Layer-2. To this end, a bridge is used between ETH from the Mainnet & WETH from Gnosis Chain.
+For cheaper transactions, Gnosis Chain (formerly xDAI Chain) is used as an alternative. To this end, a bridge is used between ETH from the Mainnet and WETH from Gnosis Chain.
 
 Therefore, to prevent spam attacks that will overload the bridge, the withdrawal amount has to be larger than 0.05 ETH.
 

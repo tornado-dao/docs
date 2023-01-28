@@ -4,7 +4,7 @@ This is a guide to using Tornado Cash after the 8th August crisis, when the OFAC
 
 -------
 ### LANGUAGE:&nbsp;&nbsp;&nbsp;|<ul class="langs"><li class="lang-p">ENG*</li><li class="lang-p"><a href="https://hackmd.io/@gozzy/tornado-cash-制裁后教程">ZH</a></li><li class="lang-p"><a href="https://hackmd.io/@gozzy/tornado-cash-tras-la-censura">ES</a></li><li class="lang-p"><a href="https://hackmd.io/@gozzy/tornado-cash-после-цензуры">RU</a></li></ul>
---------
+-------
 
 ## Community build
 
@@ -13,7 +13,7 @@ _The source code for the community build can be found on [the offical community 
 * Current build version: **ea97a39**
 * Changelog: [#003](https://development.tornadocash.community/tornadocash/classic-ui/pulls/10)
 
-**See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**.
+**See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**
 
 ### ENS resolvers
 

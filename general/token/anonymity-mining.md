@@ -1,4 +1,4 @@
-# Anonymity Mining
+# Anonymity mining
 
 Anonymity mining is an incentive to increase the level of privacy in any coin-joining or coin-mixing protocols by rewarding participants anonymity points (AP) dependent on how long they hedge their assets in a pool.
 
@@ -18,17 +18,17 @@ One of the community members created the resource of [a mining spreadsheet 13](h
 
 1\. Decide what amount and asset to deposit by selecting it through the dropdown menu, before clicking on "Connect" and "Deposit".
 
-![](../.gitbook/assets/m3fh0gl.png)
+![](/.gitbook/assets/m3fh0gl.png)
 
 2\. Take a record of your depositing note and back it up safely, **do not share this with anyone or risk losing your deposit and reward.**
 
-![](../.gitbook/assets/vhustru.png)
+![](/.gitbook/assets/vhustru.png)
 
 3\. Generate the proof and submit the transaction.
 
 4\. Your deposit should now be viewable on the bottom of the page, you can track how much AP it earns here; remember the longer your deposit remains active, the more AP you earn.
 
-![](../.gitbook/assets/k6juetp.png)
+![](/.gitbook/assets/k6juetp.png)
 
 _Notes that are active (not withdrawn) are known as “unspent” notes._
 
@@ -36,29 +36,29 @@ _Notes that are active (not withdrawn) are known as “unspent” notes._
 
 1\. First you must create a mining account and store those credentials on-chain for easy recovery (requires a transaction), **like depositing notes, you should never share your mining recovery key with anyone** and ensure to back it up in a safe place. This feature is not supported by hardware wallets so it’s encouraged to store the information as presented\_.\_
 
-![](../.gitbook/assets/lskzkgk.png)
+![](/.gitbook/assets/lskzkgk.png)
 
 2\. Take an active deposit through providing an unspent note and withdraw to an address of preference and decide whether to use a relayer or not (_to maintain a deposit’s anonymity it is always advised to use a relayer_), this will bring the note into a “spent” state.
 
-![](../.gitbook/assets/aid86cj.png)
+![](/.gitbook/assets/aid86cj.png)
 
 **Remember to still keep your depositing notes a secret even after withdrawing, as they still retain the ability to redeem AP.**
 
-![](../.gitbook/assets/bpsqxxr.png)
+![](/.gitbook/assets/bpsqxxr.png)
 
 3\. Visit the mining route of the application and enter your spent note, you may be faced with one of the following situations.
 
 * **The ability to claim your spent note**: click the “Claim reward” button and submitting the transaction either by using a relayer or not, once confirmed your AP balance should update to reflect the action.
 
-![](../.gitbook/assets/e9jyqhu.png)
+![](/.gitbook/assets/e9jyqhu.png)
 
 * **The inability to claim a spent note:** _“Warning: The note is not yet ready for anonymity mining. You can wait few days before trying again”_ - This means the Merkle trees are out of sync and require a transaction to be updated.
 
-![](../.gitbook/assets/i6qtr0f.png)
+![](/.gitbook/assets/i6qtr0f.png)
 
 Updating the trees can be an expensive process, **it is recommended that users with small deposits wait for the larger miners to update the trees, this could take anywhere from a few days to a week**. If you want to view your event relative to the current pending batches. Click the _“Show mining note information”_ hyperlink, here you can also pay the transaction fees to sync the tree relative to your withdrawal through the “Update trees” button.
 
-![](../.gitbook/assets/d8dmxjj.png)
+![](/.gitbook/assets/d8dmxjj.png)
 
 ### How to exchange AP
 
@@ -80,6 +80,6 @@ It is always recommended to plan when deciding to mine any of the anonymity sets
 
 For more information on anonymity mining, seek the following resources:
 
-* [Tornado.Cash governance proposal article](https://tornado-cash.medium.com/tornado-cash-governance-proposal-a55c5c7d0703)
-* [Tornado.Cash anonymity mining optimisation article](https://tornado-cash.medium.com/gas-price-claimed-anonymity-mining-a-victim-but-now-everyone-can-claim-ap-5441aaa32a1a)
+* [Tornado Cash governance proposal article](https://tornado-cash.medium.com/tornado-cash-governance-proposal-a55c5c7d0703)
+* [Tornado Cash anonymity mining optimisation article](https://tornado-cash.medium.com/gas-price-claimed-anonymity-mining-a-victim-but-now-everyone-can-claim-ap-5441aaa32a1a)
 * [Anonymity mining explained (technical)](https://torn.community/t/anonymity-mining-technical-overview/15)

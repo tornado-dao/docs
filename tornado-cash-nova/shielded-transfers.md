@@ -1,4 +1,4 @@
-# Shielded Transfers on Nova
+# Shielded transfers
 
 One of the specificity of Tornado Cash Nova is the introduction of shielded transfers. It allows shielded transactions of deposited tokens while staying within the pool.
 

@@ -1,4 +1,4 @@
-# Deposit & Withdraw
+# Deposit and withdraw
 
 This tutorial is a step-by-step explanation of how to deposit & withdraw your funds. If you want to understand how the internal system of Tornado.cash works, please refer to [this tutorial](../general/how-does-tornado.cash-work.md).
 
@@ -6,7 +6,7 @@ This tutorial is a step-by-step explanation of how to deposit & withdraw your fu
 
 ### Choose a chain
 
-[Tornado cash](https://tornadocash.eth.link) is available on several blockchains, so you will have to choose among 4 chains:
+Tornado Cash Classic is available on several blockchains, so you will have to choose among 4 chains:
 
 ![](/.gitbook/assets/azpoj.gif)
 
@@ -28,7 +28,7 @@ Click on `Deposit` and store your note on a secure place before clicking on `I b
 
 ### Be patient
 
-As explained [here](../general/tips-to-remain-anonymous.md#be-patient), the longer you wait, the greater your anonymity set will be.
+As explained [here](/general/guides/opsec.md#be-patient), the longer you wait, the greater your anonymity set will be.
 
 Congrats ! You did it. Now your tokens are on the Tornado.Cash pool.
 
@@ -36,7 +36,7 @@ Congrats ! You did it. Now your tokens are on the Tornado.Cash pool.
 
 ### Choose a chain
 
-[Tornado cash](https://tornadocash.eth.link) is available on several blockchains, so you will have to choose among 4 chains:
+Tornado Cash Classic is available on several blockchains, so you will have to choose among 4 chains:
 
 ![](/.gitbook/assets/enregistrement-de-le-cran-2021-08-25-a-16.15.15-1-.gif)
 
@@ -48,7 +48,7 @@ Use your deposit note by pasting it in the corresponding box. Click on `Withdraw
 
 ![](/.gitbook/assets/abdaaaa.png)
 
-## Note Account
+## Note account
 
 A Note Account allows to **store encrypted on-chain backups** of private notes. This makes safe storage of funds hassle- and stress-free with the security of the Ethereum blockchain backing each note.
 
@@ -62,5 +62,5 @@ A Note Account allows to **store encrypted on-chain backups** of private notes. 
 ![](https://i.imgur.com/AqkPo5o.png)
 
 
-**Never share your Note Account key.**
+**Never share your note account key.**
 

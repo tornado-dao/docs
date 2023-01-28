@@ -9,11 +9,13 @@ The Tornado Cash community facilliates discourse for governance and more through
 * [**Community Matrix**](https://matrix.tornadocash.community)
 * [**Community Twitter**](https://twitter.com/TornadoCashOrg)
 
-_For more information on_ [_how governance works._](governance.md)
+_For more information see the section on_ [_Governance_](governance.md).
 
 ## How to get involved?
 
-> *Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts. Please understand the laws in your jurastiction*
+{% hint style="danger" %}
+*Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts. Please understand the laws in your jurastiction*
+{% endhint %}
 
 Join the community on one or more of the social portals and start seeking where you can help make a difference, active areas of assistence required are:
 

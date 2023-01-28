@@ -1,9 +1,3 @@
----
-description: >-
-  To deposit or withdraw funds, you will need to connect your wallet on Tornado
-  Cash.
----
-
 # How to connect your wallet
 
 ## Connect your wallet
@@ -14,7 +8,7 @@ To connect your wallet to Tornado Cash, you have two options: You can either cli
 
 You can also click on **Settings** on the top right of the page then click on **Connect your wallet.**&#x20;
 
-![Connecting via Settings](<.gitbook/assets/Screen Recording 2022-05-16 at 4.07.52 PM.gif>)
+![Connecting via settings](<.gitbook/assets/Screen Recording 2022-05-16 at 4.07.52 PM.gif>)
 
 We recommend you to use Metamask since it is currently the most reliable and stable wallet.
 
@@ -73,7 +67,7 @@ To connect your wallet, you will need your phone. If you have a ImToken wallet, 
 
 ![Connecting ImToken](<.gitbook/assets/imtoken.gif>)
 
-### **Argent Wallet**
+### **Argent wallet**
 
 To connect your wallet, you will need your phone. If you have a Argent wallet, you should open the application then follow the next steps:
 

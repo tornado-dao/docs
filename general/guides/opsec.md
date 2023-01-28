@@ -1,4 +1,4 @@
-# Tips to Remain Anonymous
+# Tips to remain anonymous
 
 The Tornado Cash tool allows you to remain anonymous on-chain. However, if the tool is used without protecting oneself upstream and downstream, there is no point and the anonymity would only be partial. There are practices to avoid this.
 

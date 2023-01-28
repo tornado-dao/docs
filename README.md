@@ -2,6 +2,10 @@
 
 ![](/.gitbook/assets/image.png)
 
+{% hint style="danger" %}
+*Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts*
+{% endhint %}
+
 Tornado Cash is a **non-custodial** **privacy protocol** allowing **permissionless** shielded transactions on Ethereum and derivative networks. Tornado Cash is not a mixer, as assets are never commingled due to the presence of zero knowledge cryptography.
 
 The core of the protocol is ungovernable and immutable, given Ethereum's distributed state and the provenance of the contracts, they can neither be changed nor tampered with. Therefore, nobody - including the original developers - can modify or inhibit the protocol. All governance and associated smart contracts are deployed by the community.
@@ -19,8 +23,6 @@ Learn more about [_How does Tornado.Cash work?_](general/how-does-tornado.cash-w
 Since its inception in 2019, Tornado Cash has been mainly operating **on the Ethereum network**, with anonymity pools for ETH, DAI, cDAI, USDC, USDT and WBTC.
 
 Since June 2021, the smart contracts **have also been deployed on other side-chains & blockchains**. These deployments enabled network agnostic functionality, allowing for faster and cheaper transactions.
-
-Nework deployments:
 
 * **Ethereum** 
 	* **ETH** (Ethereum)
@@ -66,8 +68,8 @@ Tornado Cash is represented by it's community, collaboration is facilitated thro
 
 All protocol related code is open-source and is published to two independent git instances:
  
-* [Community git](https://development.tornadocash.community): store of the latest community maintained repositories.
-* [Github](https://github.com/tornadocash): public archive after the OFAC sanctions.
+* [Community git](https://development.tornadocash.community): store of the latest community maintained repositories
+* [Github](https://github.com/tornadocash): public archive after the OFAC sanctions
 
 The existence of zero knowledge in the protocol was based **on open-source research authored by ZCash**. To implement a zero knowledge scheme, [a trusted setup is required](https://tornado-cash.medium.com/tornado-cash-trusted-setup-ceremony-b846e1e00be1), which is essentially a store of random data from various sources defining robustness in generation of proving and verifying keys. Which successfully occured for the protocol on [May 2020 with 1114 contributions](https://tornado-cash.medium.com/the-biggest-trusted-setup-ceremony-in-the-world-3c6ab9c8fffa). This significant number of contributors makes it implausible to compromise the protocol by faking zero-knowledge proofs.
 

@@ -1,7 +1,5 @@
 # How to use TOR with Tornado Cash
 
-On-chain confidentiality is ensured by the [Tornado Cash](https://tornado.cash) tool.
-
 However, before and after your transactions are executed, your privacy may not be ensured. That's why we advise you to use TOR when you use Tornado Cash.
 
 Here is a quick and easy tutorial to ensure your anonymity.
@@ -18,19 +16,19 @@ Then, run it.
 
 First, search for `about:config` on your URL navigation bar.
 
-![](../.gitbook/assets/aboutconfig.png)
+![](/.gitbook/assets/aboutconfig.png)
 
 Then, accept the caution message by clicking on `Accept the Risk and Continue`.
 
-![](../.gitbook/assets/aboutconfig2.png)
+![](/.gitbook/assets/aboutconfig2.png)
 
 Search for `wasm` and turn `javascript.options.wasm` on true.
 
-![](../.gitbook/assets/wasm.png)
+![](/.gitbook/assets/wasm.png)
 
 Search for `indexedDB` and turn `dom.indexedDB.logging.details` and `dom.indexedDB.logging.enabled` on true
 
-![](../.gitbook/assets/indexeddb.png)
+![](/.gitbook/assets/indexeddb.png)
 
 ### Step **#3 -** Install Metamask
 
@@ -56,5 +54,5 @@ Then, you can add Metamask to your toolbar, by doing a right click on it and dra
 
 ![](</.gitbook/assets/metamaskicon(1).gif>)
 
-### Step **#4 - Enjoy your privacy** :sunglasses:****
+### Step **#4 - Enjoy your privacy** 
 

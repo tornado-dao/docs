@@ -1,6 +1,6 @@
-# More Anonymity Tips
+# More anonymity tips
 
-For this section, we refer you to the [tips-to-remain-anonymous.md](../general/tips-to-remain-anonymous.md "mention") tutorial as a first step. All points mentioned in this tutorial still apply to Tornado Cash Nova.
+For this section, we refer you to the [tips-to-remain-anonymous.md](../general/guides/opsec.md "mention") tutorial as a first step. All points mentioned in this tutorial still apply to Tornado Cash Nova.
 
 As a quick reminder, these tips include:
 
@@ -14,19 +14,19 @@ As a quick reminder, these tips include:
 
 However, with its new features, Tornado Cash Nova requires further precautions to maintain anonymity.
 
-## Use of Relayers <a href="#use-of-relayers" id="use-of-relayers"></a>
+## Use of relayers 
 
-Gas fees payments are necessary for transactions. For shielded transfers & withdrawals, two payment methods are available to provide ETH for gas fee. You can either **connect your wallet or use a Relayer**.
+Gas fees payments are necessary for transactions. For shielded transfers & withdrawals, two payment methods are available to provide ETH for gas fee. You can either **connect your wallet or use a relayer**.
 
 Going through your wallet for this gas fee can compromise the anonymity of the transaction if used ETH are linkable to your identity. Therefore, **it is recommended to use a Relayer to preserve privacy**
 
 ![Tips1](https://i.imgur.com/PsZ89Ym.png)
 
-## Choice of Withdrawal Amounts <a href="#choice-of-withdrawal-amounts" id="choice-of-withdrawal-amounts"></a>
+## Custom withdrawal amounts
 
 The customized amounts feature offers more flexibility & freedom of usage. However, it can compromise your privacy if used carelessly.
 
-### Choosing predefined amounts for withdrawals <a href="#choosing-predefined-amounts-for-withdrawals" id="choosing-predefined-amounts-for-withdrawals"></a>
+### Choosing predefined amounts for withdrawals 
 
 ![Tips2](https://i.imgur.com/dKYvNQT.png)
 

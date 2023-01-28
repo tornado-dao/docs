@@ -38,7 +38,7 @@ Individuals should take time to review the matters they are voting on, as given 
 
 To allow easy auditing of the proposals execution and ensure the highest possibility for your proposal to win consensus, bytecode should be verified on Etherscan using the contract source code. 
 
-![](.gitbook/assets/181d612b6c57964bab59c8e5b766f5247211083d.png)
+![](/.gitbook/assets/181d612b6c57964bab59c8e5b766f5247211083d.png)
 
 Look for the contract address on Etherscan and make sure that the source code is verified  before voting.
 

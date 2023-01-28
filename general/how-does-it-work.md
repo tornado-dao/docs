@@ -1,4 +1,4 @@
-# How Does Tornado Cash Work?
+# How does Tornado Cash work?
 
 Before diving into the tutorials explaining & easing the use of Tornado.Cash, here is an overall overview of the protocol's global functioning.
 
@@ -27,7 +27,7 @@ The strength of such protocol is linked directly to its number of users and the 
 
 _More recommendations are provided in:_ [_Tips to remain anonymous_](tips-to-remain-anonymous.md)_._
 
-### Contribution of zk-SNARK & hashing process
+### Contribution of zk-SNARK and hashing process
 
 Tornado.Cash uses Zero-Knowledge Succinct Non-Interactive Argument of Knowledge (also called zk-SNARK) to verify & allow transactions.
 

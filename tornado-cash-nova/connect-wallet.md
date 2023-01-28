@@ -1,14 +1,12 @@
-# Logging In Tornado Cash Nova
+# Connect wallet
 
 Launched in December 2021, Tornado Cash Nova offers the freedom to choose customized amounts for transactions, as well as the ability to transfer tokens without leaving the anonymity pool. With such unique features, this new pool requires its own set of instructions.
 
-Tornado Cash Nova (beta version) can be accessed through its own decentralized app at[ nova.tornadocash.eth.link](https://nova.tornadocash.eth.link).
+Tornado Cash Nova (beta version) can be accessed through its own decentralized app at [nova.tornadocash.eth](https://app.ens.domains/name/nova.tornadocash.eth/details)
 
 ![](https://i.imgur.com/F8pojDs.png)
 
-First of all, welcome to Tornado Cash Nova pool & let’s discover how this brand new tool functions 🌪
-
-## Log In <a href="#log-in-nova" id="log-in-nova"></a>
+## Log In 
 
 ![](https://i.imgur.com/uHPTk13.png)
 
@@ -19,7 +17,7 @@ You can log into your Tornado Cash Nova account either by:
 
 Each account is connected to a unique **shielded address** (as well as a unique **shielded key**) that can both be used to log in & manage your balance within the Nova pool.
 
-### Tornado Cash Nova Account <a href="#tornado-cash-nova-account" id="tornado-cash-nova-account"></a>
+### Account 
 
 Logging into the Nova pool will allow you to:
 
@@ -31,11 +29,10 @@ Logging into the Nova pool will allow you to:
 Only those who have access to your Metamask wallet or to your Shielded key will be able to access these informations regarding your account (i.e. your shielded balance).\
 ⚠️ Be aware of which information you share with whom.
 
-# Logging in with MetaMask <a href="#metamask-wallet" id="metamask-wallet"></a>
+# Logging in with MetaMask
 
 Each Tornado Cash Nova account is linked to a shielded address. As mentionned above, users have two ways to access their account & its balance. One of these ways is **through a MetaMask wallet connected to the appropriate shielded address**.
 
-* Go to https://nova.tornadocash.eth.limo/ or any of the alternative links from Tornado Cash landing page.
 * Click on the `Log in` button.
 
 ![](https://imgur.com/aSjaNa4.png)
@@ -59,8 +56,7 @@ After the transaction is succesful, you will find your shielded balance here.
 
 To fund **another registered shielded address**, paste it under *Recipient Address*, and follow the same steps as above.
 
-_More information about the Funding action is availaible on_ [_Fund & Withdraw on Nova_](fund-and-withdraw-on-nova.md)__
-
+_More information see the section on_ [_Deposit and Withdraw_](deposit-withdraw.md)__
 
 # Set up an account with a shielded key
 
@@ -78,7 +74,7 @@ Your shielded address will be crypted & created with the generation of a shielde
 
 Once the account is set, you will be able to receive shielded transfers of tokens from any another address registered to the pool. You will also be able to fund, transfer & withdraw tokens as you wish.
 
-# Logging in with a Shielded Key <a href="#shielded-key" id="shielded-key"></a>
+# Logging in with a shielded Key 
 
 As seen above, the other way to log in is **through the generated Shielded Key** that is created when an account is created through the set up of a new shielded address.
 
@@ -97,7 +93,7 @@ Once you are logged in with your address & your account is set up, you can downl
 
 ![](https://i.imgur.com/F2Scf8w.png)
 
-To obtain full privacy, the same good practices that were recommended for traditional Tornado Cash pools are still required. _You can find guidelines to maintain privacy in the protocol’s documentation:_ [_Tips to remain anonymous_](../guides/opsec.md) _&_ [_More anonymity tips_](anonymity-tips.md)_._
+To obtain full privacy, the same good practices that were recommended for traditional Tornado Cash pools are still required. _You can find guidelines to maintain privacy in the sections;_ [_Tips to remain anonymous_](../general/guides/opsec.md) _and_ [_Anonymity tips_](anonymity-tips.md)_._
 
 \_\_
 

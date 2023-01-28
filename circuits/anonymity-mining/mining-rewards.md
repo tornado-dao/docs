@@ -1,23 +1,16 @@
----
-description: >-
-  Anonymity Mining rewards are claimed using ZK proofs showing the block
-  duration that notes were left deposited. Anonymity Points are kept in shielded
-  accounts until swapped for TORN.
----
+# Reward claim
 
-# Reward Claim
-
-## Account Tree
+## Account tsree
 
 Anonymity Points claimed as rewards for anonymity mining are stored in "shielded" accounts within a Merkle Tree, using many of the same patterns as in the core deposit contract and Tornado Trees.
 
-### Shielded Balance
+### Shielded balance
 
 The special property that the accounts tree brings to the table is that only the owner of the account knows its balance. Each time that an account's balance is updated by claiming additional rewards, or withdrawing from it, a new account is created, and the old account is nullified.
 
 The balance of an account is stored as a component of the commitment hash that is inserted into the tree. The balance of an account can only by known by having the private key used to produce an encrypted backup of its commitment inputs.
 
-### Account Commitment
+### Account commitment
 
 An account commitment consists of three components:
 
@@ -27,9 +20,9 @@ An account commitment consists of three components:
 
 An account commitment hash is the Poseidon hash of these three components
 
-## Claiming a Reward
+## Claiming a reward
 
-### Inputs to a Reward Proof
+### Inputs to a reward proof
 
 #### The total set of public inputs for a reward proof are:
 
@@ -64,7 +57,7 @@ An account commitment hash is the Poseidon hash of these three components
 14. The path indices to the withdrawal in the Tornado Trees withdrawal tree, as an integer, left-padded with zeroes
 15. An array of path elements to the withdrawal in the Tornado Trees withdrawal tree
 
-### Proven Claims
+### Proven claims
 
 Rewards are claimed by proving that:
 
@@ -74,13 +67,13 @@ Rewards are claimed by proving that:
 4. The amount you're claiming is then a multiple of the agreed-upon reward rate, times the specified block duration
 5. The disclosed "reward nullifier" is the Poseidon hash of the original note nullifier
 
-### Sanity Checks
+### Sanity checks
 
 An invariant constraint is first created showing that the amount that is coming from an existing account, plus the block reward rate times the block duration, is equal to the new account's balance plus the relayer fee.
 
 An overflow check is then performed on the input, output, and block duration values to ensure that they fit within 248 bits, 248 bits, and 32 bits, respectively, without overflowing.
 
-### Input Account Validation
+### Input account validation
 
 The input account balance, secret, and nullifier are hashed to obtain the input account commitment, and then the path elements and path indices are used to verify that such a commitment exists within the specified input root, but in such a way that if the input account balance is 0, the check passes regardless.
 
@@ -88,13 +81,13 @@ This scheme allows for new accounts to be created without publicly disclosing th
 
 The public input nullifier hash is checked against the input account's nullifier component.
 
-### Output Account Validation
+### Output account validation
 
 The output account balance, secret, and nullifier are hashed to obtain the output account commitment, and are checked against the public output commitment hash.
 
 The account tree update is validated using the input root, output root, output commitment as a new leaf, and the specified output path elements and indices.
 
-### Tornado Trees Validation
+### Tornado trees validation
 
 The Tornado Commitment used for the note being claimed is computed using the note secret and nullifier, and then the corresponding commitment in the Tornado Trees deposit tree is computed using the Tornado instance address, note commitment, and deposit block number as components.
 
@@ -102,15 +95,15 @@ The deposit commitment is then verified to exist at the specified deposit path b
 
 The withdrawal commitment in the Tornado Trees withdrawal tree is then computed using the Tornado instance address, note nullifier hash, and withdrawal block number as components. The withdrawal commitment is verified to exist at the specified withdrawal path beneat the withdrawal tree root.
 
-### Reward Nullifier
+### Reward nullifier
 
 The reward nullifier for the provided note is then computed by generating the Poseidon hash of the note's nullifier. This is compared to the reward nullifier specified as a public input.
 
-### Args Hash Square
+### Args hash square
 
 As a last step, the args hash is squared into a public output, to ensure that the reward transaction parameters cannot be tampered with relative to the proof.
 
-## Completing the Reward Transaction
+## Completing the reward transaction
 
 Using the generated proof, we can now call the `reward` method of the Miner contract.
 
@@ -133,7 +126,7 @@ If these preconditions are met, then:
 4. If applicable, the relayer is rewarded TORN using the fee AP at the current AMM rate
 5. A New Account event is emitted
 
-#### Batch Rewards
+#### Batch bewards
 
 There is an alternate method in the Miner contract which deals with "batch rewards". While most transactions claim rewards individually, batch reward transactions claim multiple rewards at once. This avoids having to wait for the next block for each reward claim, since each claim has to insert a new leaf from the last account root.
 
