@@ -39,6 +39,7 @@
 
 ## Resources
 
+* [Deployments](general/deployments.md)
 * [Compliance tool](general/resources/compliance-tool.md)
 * [Analytics](general/resources/analytics.md)
-* [Deployments](general/deployments.md)
+* [Tutela](general/resources/tutela.md)
