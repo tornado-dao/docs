@@ -1,6 +1,6 @@
 # Anonymity mining
 
-Anonymity mining is an incentive to increase the level of privacy in any coin-joining or coin-mixing protocols by rewarding participants anonymity points (AP) dependent on how long they hedge their assets in a pool.
+Anonymity mining was an incentive to increase the level of privacy in any coin-joining or coin-mixing protocols by rewarding participants anonymity points (AP) dependent on how long they hedge their assets in a pool.
 
 {% hint style="warning" %}
 _Tornado Cash anonymity mining program began on December 18, 2020 and has ended on December 18, 2021._
@@ -82,4 +82,3 @@ For more information on anonymity mining, seek the following resources:
 
 * [Tornado Cash governance proposal article](https://tornado-cash.medium.com/tornado-cash-governance-proposal-a55c5c7d0703)
 * [Tornado Cash anonymity mining optimisation article](https://tornado-cash.medium.com/gas-price-claimed-anonymity-mining-a-victim-but-now-everyone-can-claim-ap-5441aaa32a1a)
-* [Anonymity mining explained (technical)](https://torn.community/t/anonymity-mining-technical-overview/15)

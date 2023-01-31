@@ -102,16 +102,16 @@ The minimum staked amount is currently set by Tornado Cash governance at **`300 
 
 When a relayer is used in the Tornado Cash pool, a small amount of TORN is automatically collected from this staked balance by the `StakingReward` contract. This element is essential to keep in mind as relayers will need to keep enough TORN locked (\~`40 TORN` at the moment in April 2022) to be able to pay back the transaction fee to the staking contract.
 
-The collected fees are subsequently distributed among DAO members with locked TORN tokens. TORN are usually locked to participate in on-chain governance (submitting & voting on proposals). You can find more information both on the _[Staking documentation page](../token/staking.md).
+The collected fees are subsequently distributed among DAO members with locked TORN tokens. TORN are usually locked to participate in on-chain governance (submitting & voting on proposals). You can find more information both on the _[Staking documentation page](../token/staking.md)_.
 
 {% hint style="warning" %}
-Your staked TORN amount is not claimable, and it is non-refundable.
+Your staked TORN amount is not claimable, and it is non-refundable
 {% endhint %}
 
 ![](/.gitbook/assets/5.png)
 
 ### 6. Final verification and registration
 
-Last but not least, we advise you to **double-check all information** displayed in the Summary before registering.
+Last but not least, we advise you to **double-check all information** displayed in the summary before registering.
 
 ![](/.gitbook/assets/6.png)
