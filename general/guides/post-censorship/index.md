@@ -1,10 +1,10 @@
-# Tornado Cash usage post-censorship
+# Tornado Cash post-censorship
 
 This is a guide to using Tornado Cash after the 8th August crisis, when the OFAC decided to sanction the organisation and the smart contracts. This led to a widespread wave of censorship from middleware service providers, resulting in users being vulnerable and unable to access their assets.
 
 --------
 
-<h4>LANGUAGE:&nbsp;&nbsp;<a href="https://hackmd.io/@gozzy/tornado-cash-制裁后教程">ZH</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://hackmd.io/@gozzy/tornado-cash-tras-la-censura">ES</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://hackmd.io/@gozzy/tornado-cash-после-цензуры">RU</a>&nbsp;&nbsp;</h4>
+**LANGUAGE:&nbsp;&nbsp;[ZH](zh.md)&nbsp;&nbsp;|&nbsp;&nbsp;[ES](es.md)&nbsp;&nbsp;|&nbsp;&nbsp;[RU](ru.md)&nbsp;&nbsp;**
 
 --------
 
@@ -36,12 +36,11 @@ The latest community builds are available at:
 It is now possible to access the builds via onion hidden services with the community resolver (3th.ws), if there is no response see the [network status page](https://status.torproject.org/) for possible disruption.
 
 * [onion.tornadocash.3th.ws](https://onion.tornadocash.3th.ws)
-    * [fueywrkuuqfikscslaavck762p6xr7fiiakrb2uy3acne4z67jeanqid.onion](https://fueywrkuuqfikscslaavck762p6xr7fiiakrb2uy3acne4z67jeanqid.onion)
+    * [h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion](https://h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion/)
 * [onion.nova.tornadocash.3th.ws](https://onion.nova.tornadocash.3th.ws)
-    * [y7ghfvm6jlgfvx25sy5l7muvqnqkw37jjbmzbikpn6sfma65dp3qysqd.onion](https://y7ghfvm6jlgfvx25sy5l7muvqnqkw37jjbmzbikpn6sfma65dp3qysqd.onion)
+    * [tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion](https://tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion)
 
 #### IPFS details
-
 
 To get the IPFS content hash and link from the domain details. Visit the ENS application domain page at either:
 
@@ -84,33 +83,32 @@ The content hash of this link is `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgab
 
 --------
 
-<h4>LANGUAGE:&nbsp;&nbsp;<a href="https://hackmd.io/@gozzy/tornado-cash-制裁后教程">ZH</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://hackmd.io/@gozzy/tornado-cash-tras-la-censura">ES</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://hackmd.io/@gozzy/tornado-cash-после-цензуры">RU</a>&nbsp;&nbsp;</h4>
+**LANGUAGE:&nbsp;&nbsp;[ZH](zh.md)&nbsp;&nbsp;|&nbsp;&nbsp;[ES](es.md)&nbsp;&nbsp;|&nbsp;&nbsp;[RU](ru.md)&nbsp;&nbsp;**
 
 --------
 
 
-* If you want to deposit you may have to change your wallet RPC, as most providers have censored the smart contracts. One of these providers is Infura, which Metamask uses by default.
+* If you want to deposit you may have to change your wallet RPC, as most providers have censored the smart contracts. **The default provider of Metamask, Infura along with Ankr and Alchemy do not prohibit transactions to and from the protocol, governance and the TORN token**. 
 
-* Try searching for a working endpoint on [Chainlist](https://chainlist.org/), which could take multiple attempts (take note of the ChainID for network configuration). An example of how to change your RPC provider for MetaMask is shown below. 
+* Try searching for an alternative working endpoint on [Chainlist](https://chainlist.org/), which could take multiple attempts (take note of the ChainID for network configuration). An example of how to change your RPC provider for MetaMask is shown below. 
 
-![](/.gitbook/assets/zOwfk4k.gif)
+![](../../../.gitbook/assets/zOwfk4k.gif)
 
 * Sometimes visiting the application you could be greeted with the following message, to fix this click "OPEN SETTINGS". 
 
-![](/.gitbook/assets/xcNzhNG.png)
+![](../../../.gitbook/assets/xcNzhNG.png)
 
 * You'll then be displayed a dropdown selection, defaulted to a selection. Click on it and select the "Custom" option. 
 
-![](/.gitbook/assets/zrY5GEi.png)
+![](../../../.gitbook/assets/zrY5GEi.png)
 
 * Here enter a non-censoring RPC provider depending on your network and this will resolve application issues.
 
-![](/.gitbook/assets/dE13HsA.png)
-
+![](../../../.gitbook/assets/dE13HsA.png)
 
 * Then you are freely able to withdraw, deposit, stake or participate in decentralised governance like nothing ever happened.
 
-### FAQ 
+## FAQ 
 
 > Why do I keep recieving the error `Failed to fetch relayers`?
 
@@ -120,13 +118,13 @@ The content hash of this link is `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgab
 
 * This error is either related to a poor connection, it usually can be solved by refreshing or changing VPN location for better latency.
 
-> Why do I keep recieving the error `Failed to fetch all deposit events` when trying to withdraw?
+> Why do I keep recieving the error `Failed to fetch all deposit events from contract` when trying to withdraw?
 
 * This error is related to a poor connection or using a censored RPC endpoint. To resolve this either: 
     * change VPN location for better latency    
     * try a new browser or method of access
     * configure the application RPC configuration to an alternative
 
-> Why can't make a deposit from my wallet?
+> Why can't I make a deposit from my wallet?
 
-* Most RPCs censor transactions to the protocol and governance since the OFAC sanctions, you need to configure your wallet RPC to a uncensored endpoint. 
+* Most RPCs censor transactions to the protocol and governance since the OFAC sanctions, you need to configure your wallet RPC to a uncensored endpoint. . 

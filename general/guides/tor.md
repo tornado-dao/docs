@@ -16,15 +16,15 @@ Then, run it.
 
 First, search for `about:config` on your URL navigation bar.
 
-![](/.gitbook/assets/aboutconfig.png)
+![](../../.gitbook/assets/aboutconfig.png)
 
 Then, accept the caution message by clicking on `Accept the Risk and Continue`.
 
-![](/.gitbook/assets/aboutconfig2.png)
+![](../../.gitbook/assets/aboutconfig2.png)
 
 Search for `wasm` and turn `javascript.options.wasm` on true.
 
-![](/.gitbook/assets/wasm.png)
+![](../../.gitbook/assets/wasm.png)
 
 Search for `indexedDB` and turn `dom.indexedDB.logging.details` and `dom.indexedDB.logging.enabled` on true
 

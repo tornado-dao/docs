@@ -18,9 +18,7 @@ Currently, it is fixed at `0.3%` . Some pools remain without fees, either becaus
 
 ## How to become a relayer?
 
-Anyone can become a relayer for the protocol in **6 simple steps** through the relayer registry user interface [relayers-network.tornadocash.eth](https://app.ens.domains/name/relayers-network.tornadocash.eth/details)).
-
-Below you will find everything your need to join our relayers' club & get listed on Tornado Cash decentralized relayer registry.
+Anyone can become a relayer for the protocol in **6 simple steps** through the relayer registry user interface [relayers-network.tornadocash.eth](https://app.ens.domains/name/relayers-network.tornadocash.eth/details).
 
 ### 1. Disclaimer
 
@@ -36,11 +34,11 @@ The formula for designating a relayer is as follows:
 
 ### 2. Set up relayer
 
-The first concrete step is to run the Tornado Cash Relayer software for Ethereum Mainnet on your computer. All steps are outlined in the protocol's github. To complete this task successfully, you will have to carefully follow [these instructions](https://github.com/tornadocash/tornado-relayer#deploy-with-docker-compose).
+The first concrete step is to run the Tornado Cash Relayer software for Ethereum Mainnet on your computer. All steps are outlined in the protocol's github. To complete this task successfully, you will have to carefully follow [these instructions](https://development.tornadocash.community/tornadocash/classic-relayer).
 
 Once completed, you will need to insert your url in the input box.
 
-![](</.gitbook/assets/2 (1).png>)
+![](<../../.gitbook/assets/2 (1).png>)
 
 {% hint style="warning" %}
 It is strongly recommended that you use your own RPC nodes. Instructions on how to run full nodes can be found [here](https://github.com/feshchenkod/rpc-nodes).
@@ -82,7 +80,7 @@ Tornado Cash Nova uses its own version of the software. If you wish to become a 
 | ------------------- |
 | gnosis-nova.xxx.eth |
 
-![](/.gitbook/assets/3.png)
+![](../../.gitbook/assets/3.png)
 
 ### **4. Set up workers**
 
@@ -92,7 +90,7 @@ To ensure an extra level of security, we advise you to set up more than one work
 
 Only the mainnet requires you to register workers. All other networks do not require the use of registered workers.
 
-![](/.gitbook/assets/4.png)
+![](../../.gitbook/assets/4.png)
 
 ### 5. Stake
 
@@ -102,16 +100,16 @@ The minimum staked amount is currently set by Tornado Cash governance at **`300 
 
 When a relayer is used in the Tornado Cash pool, a small amount of TORN is automatically collected from this staked balance by the `StakingReward` contract. This element is essential to keep in mind as relayers will need to keep enough TORN locked (\~`40 TORN` at the moment in April 2022) to be able to pay back the transaction fee to the staking contract.
 
-The collected fees are subsequently distributed among DAO members with locked TORN tokens. TORN are usually locked to participate in on-chain governance (submitting & voting on proposals). You can find more information both on the _[Staking documentation page](../token/staking.md)_.
+The collected fees are subsequently distributed among DAO members with locked TORN tokens. TORN are usually locked to participate in on-chain governance (submitting & voting on proposals). You can find more information both on the _[Staking documentation page](../general/token/staking.md)_.
 
 {% hint style="warning" %}
 Your staked TORN amount is not claimable, and it is non-refundable
 {% endhint %}
 
-![](/.gitbook/assets/5.png)
+![](../../.gitbook/assets/5.png)
 
 ### 6. Final verification and registration
 
 Last but not least, we advise you to **double-check all information** displayed in the summary before registering.
 
-![](/.gitbook/assets/6.png)
+![](../../.gitbook/assets/6.png)
