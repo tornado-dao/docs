@@ -11,7 +11,10 @@
 
 ## Guides
 
-* [Usage post-censorship](general/guides/post-censorship.md)
+* [Post-censorship](general/guides/post-censorship/index.md)
+  * [RU](general/guides/post-censorship/ru.md)
+  * [ES](general/guides/post-censorship/es.md)
+  * [ZH](general/guides/post-censorship/zh.md)
 * [How to become a relayer?](general/guides/relayer.md)
 * [Local UI deployment](general/guides/local-ui.md)
 * [Tips to remain anonymous](general/guides/opsec.md)
@@ -35,7 +38,6 @@
 * [How to connect your wallet](tornado-cash-nova/connect-wallet.md)
 * [Deposit / Withdraw](tornado-cash-nova/deposit-withdraw.md)
 * [Shielded transfers](tornado-cash-nova/shielded-transfers.md)
-* [Anonymity tips](tornado-cash-nova/anonymity-tips.md)
 
 ## Resources
 

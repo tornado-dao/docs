@@ -1,16 +1,12 @@
 # How to connect your wallet
 
-## Connect your wallet
-
-To connect your wallet to Tornado Cash, you have two options: You can either click on **Connect** on the main page of Tornado Cash, _directly after selecting your deposit amount._
+To connect your wallet to Tornado Cash, you have two options: You can either click on **Connect** on the main page of Tornado Cash _directly after selecting your deposit amount._
 
 ![Connecting via the home page](.gitbook/assets/which.gif)
 
 You can also click on **Settings** on the top right of the page then click on **Connect your wallet.**&#x20;
 
 ![Connecting via settings](<.gitbook/assets/Screen Recording 2022-05-16 at 4.07.52 PM.gif>)
-
-We recommend you to use Metamask since it is currently the most reliable and stable wallet.
 
 ## **Metamask**
 
@@ -55,7 +51,6 @@ If you wish, you can navigate online through the **mobile** application. To do s
 
 ![Browsing within Trustwallet](<.gitbook/assets/trustbrowser.gif>)
 
-
 ### **ImToken**
 
 To connect your wallet, you will need your phone. If you have a ImToken wallet, you should open the application then follow the next steps:
@@ -67,7 +62,7 @@ To connect your wallet, you will need your phone. If you have a ImToken wallet, 
 
 ![Connecting ImToken](<.gitbook/assets/imtoken.gif>)
 
-### **Argent wallet**
+### **Argent**
 
 To connect your wallet, you will need your phone. If you have a Argent wallet, you should open the application then follow the next steps:
 
@@ -78,10 +73,3 @@ To connect your wallet, you will need your phone. If you have a Argent wallet, y
 
 ![Connecting Argent](<.gitbook/assets/argen.gif>)
 
-### **Other wallets**
-
-For others wallets, steps might be really similar: **WalletConnect's QR code needs to be scanned in order to link your wallet to Tornado Cash.** Make sure to always check for a scanning icon (often located on the landing page or the settings section on your wallet's application).
-
-
-
-Written by [Haneul](https://torn.community/u/haneul/)

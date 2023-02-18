@@ -93,7 +93,6 @@ Once you are logged in with your address & your account is set up, you can downl
 
 ![](https://i.imgur.com/F2Scf8w.png)
 
-To obtain full privacy, the same good practices that were recommended for traditional Tornado Cash pools are still required. _You can find guidelines to maintain privacy in the sections;_ [_Tips to remain anonymous_](../general/guides/opsec.md) _and_ [_Anonymity tips_](anonymity-tips.md)_._
+To obtain full privacy, the same good practices that were recommended for traditional Tornado Cash pools are still required. You can find a guide to maintain privacy at [_Tips to remain anonymous_](../general/guides/opsec.md)_
 
-\_\_
 

@@ -6,5 +6,5 @@ Interest gathered from external actors and over the the span of 3 months, a grou
 
 https://arxiv.org/abs/2201.06811
 
-You can try out the application publicly, [tutela.xyz](https://tutela.xyz) and view the source code of the [clustering algorithim](https://github.com/TutelaLabs/tutela-app) used.  
+You can try out the application publicly, [tutela.xyz](https://tutela.xyz) and view the [source code](https://github.com/TutelaLabs/tutela-app).  
 

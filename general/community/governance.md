@@ -1,6 +1,6 @@
 # Governance
 
-The following governance rules apply to all Tornado Cash pools (including Tornado Cash Nova).
+_Tornado Cash Classic anonymity pools are not under the control of governance, the contracts are immutable with no ownership inheritence or proxy logic ensured by the security of Ethereum._
 
 ### How to create a proposal?
 
@@ -32,17 +32,17 @@ Go to the `Voting` route of the application, look to the top of the page under t
 
 Approve the locked amount for the governance contract to transfer your tokens by clicking on the `Approve` button. Once the approve is confirmed, either by signing a message or making an approval transaction - click `Lock` to initiate the transaction to deposit. Confirm the transaction in your wallet and wait for confirmation to see the updated balance.
 
-![](</.gitbook/assets/c05e5a1813edad280544b627b24002dc8d5adcf2 (1).png>)
+![](../../.gitbook/assets/c05e5a1813edad280544b627b24002dc8d5adcf2.png)
 
 Individuals should take time to review the matters they are voting on, as given the open nature of the organisation - **the code execution could be malcious** - or may just simply be against their opinion. Proposals are encouraged to be discussed on the forums before being deployed. Review the discription, subject matter and forum thread before voting. 
 
 To allow easy auditing of the proposals execution and ensure the highest possibility for your proposal to win consensus, bytecode should be verified on Etherscan using the contract source code. 
 
-![](/.gitbook/assets/181d612b6c57964bab59c8e5b766f5247211083d.png)
+![](../../.gitbook/assets/181d612b6c57964bab59c8e5b766f5247211083d.png)
 
 Look for the contract address on Etherscan and make sure that the source code is verified  before voting.
 
-![](/.gitbook/assets/d2d37d169a94f09156e76fa522b7974cb7c9ac3f.png)
+![](../../.gitbook/assets/d2d37d169a94f09156e76fa522b7974cb7c9ac3f.png)
 
 > Using locked tokens in a vote subjects them to a timelock of 8 days approximately with current governance parameters
 

@@ -14,12 +14,12 @@ _For more information see the section on_ [_Governance_](governance.md).
 ## How to get involved?
 
 {% hint style="danger" %}
-*Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts. Please understand the laws in your jurastiction*
+*Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts. Please understand the laws in your jurisdiction.*
 {% endhint %}
 
 Join the community on one or more of the social portals and start seeking where you can help make a difference, active areas of assistence required are:
 
 * development, from frontend and tooling to smart contracts  
 * auditing, security reviews of frontend interfaces or smart contracts 
-* advocates, of privacy and distributed tooling to provide community assistence and engage in governance
+* advocates, of privacy and distributed tooling to provide community assistance and coordinate creation of public goods 
 * authors to improve protocol education and documentation  

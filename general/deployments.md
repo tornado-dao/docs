@@ -1,10 +1,8 @@
 # Tornado Cash Smart Contracts
 
-[Codes behind Tornado.Cash functioning](https://github.com/tornadocash) - smart contacts, circuits & toolchain - are fully **open sourced.** This page regroups all information regarding Tornado Cash smart contracts.
+The following addresses are deployments of the [source code of Tornado Cash smart contracts](https://github.com/tornadocash) and governance related addresses.
 
-## Smart Contracts Adresses
-
-### Tornado Cash Classic - Pools Contracts
+### Tornado Cash Classic
 
 * Ethereum Mainnet
 
@@ -107,7 +105,7 @@
 | 1 WBTC         | [0x776198CCF446DFa168347089d7338879273172cF](https://goerli.etherscan.io/address/0x776198CCF446DFa168347089d7338879273172cF) |
 | 10 WBTC        | [0xeDC5d01286f99A066559F60a585406f3878a033e](https://goerli.etherscan.io/address/0xeDC5d01286f99A066559F60a585406f3878a033e) |
 
-### Tornado Cash Nova - Pool contracts (beta)
+### Tornado Cash Nova
 
 | Contract             | Address                                                                                                                                           |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -118,7 +116,7 @@
 | Verifier 16          | [0x743494b60097A2230018079c02fe21a7B687EAA5](https://blockscout.com/xdai/mainnet/address/0x743494b60097A2230018079c02fe21a7B687EAA5#code) |
 | Hasher               | [0x94C92F096437ab9958fC0A37F09348f30389Ae79](https://blockscout.com/xdai/mainnet/address/0x94C92F096437ab9958fC0A37F09348f30389Ae79#code) |
 
-### Governance Contracts:
+### Governance
 
 | Contract                           | Address                                                                                                                          |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
