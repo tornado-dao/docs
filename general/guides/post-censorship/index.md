@@ -10,10 +10,11 @@ This is a guide to using Tornado Cash after the 8th August crisis, when the OFAC
 
 ### Community build
 
-_The source code for the community build can be found on [the offical community git](https://development.tornadocash.community/tornadocash/classic-ui). For a tutorial on how to audit the changes [see Micah's guide](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)_.  
+_The source code for the community build can be found on [the offical community git](https://git.tornado.ws/tornadocash/classic-ui). For a tutorial on how to audit the changes [see Micah's guide](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)_.  
 
-* Current build version: **ea97a39**
-* Changelog: [#003](https://development.tornadocash.community/tornadocash/classic-ui/pulls/10)
+* Current build version: **e49e3e0**
+* Stable build version: **a8c238c**
+* [Changelog](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**
 
@@ -22,11 +23,9 @@ _The source code for the community build can be found on [the offical community 
 The latest community builds are available at:
 
 * Classic:
-    * [tornadocash.3th.ws](https://tornadocash.3th.ws) (recommended)
-    * [tornadocashcommunity.eth.link](https://tornadocashcommunity.eth.link)
+    * [tornado.ws](https://tornado.ws) 
 * Nova:
-    * [nova.tornadocash.3th.ws](https://nova.tornadocash.3th.ws) (recommended)
-    * [nova.tornadocashcommunity.eth.link](https://nova.tornadocashcommunity.eth.link)
+    * [nova.tornado.ws](https://nova.tornado.ws)
 
 
 #### TOR network
@@ -50,10 +49,10 @@ To get the IPFS content hash and link from the domain details. Visit the ENS app
 The IPFS link for Classic (tornadocash.eth) for example, will look like:
 
 ```
-ipfs://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa
+ipfs://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum
 ```
 
-The content hash of this link is `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa`
+The content hash of this link is `bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum`
 
 
 #### Local IPFS deployment (recommended)
@@ -72,11 +71,9 @@ The content hash of this link is `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgab
 
 * Take the content hash and prefix it followed by a `.` to one of the following IPFS gateways:
     * `ipfs.dweb.link`
-        * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.dweb.link
-    * `ipfs.tornadocash.is` (community gateway)
-        * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.tornadocash.is
+        * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.dweb.link
     * `ipfs.cf-ipfs.com`
-        * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.cf-ipfs.com
+        * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.cf-ipfs.com
 
 
 ### RPC

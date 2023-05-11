@@ -4,10 +4,11 @@ Esta es una guía para usar Tornado Cash después de la crisis del 8 de agosto, 
 
 ## Compilación de la comunidad
 
-El código fuente de la compilación de la comunidad se puede encontrar en [el git oficial de la comunidad](https://development.tornadocash.community/tornadocash/classic-ui). Para un tutorial sobre cómo auditar los cambios mirá [la guía de Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
+El código fuente de la compilación de la comunidad se puede encontrar en [el git oficial de la comunidad](https://git.tornado.ws/tornadocash/classic-ui). Para un tutorial sobre cómo auditar los cambios mirá [la guía de Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
 
-* Versión actual de compilación **ea97a39**
-* Registro de cambios: [#003](https://development.tornadocash.community/tornadocash/classic-ui/pulls/10)
+* Versión actual de compilación: **ea97a39**
+* Versión de construcción estable: **a8c238c**
+* [Registro de cambios](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **Consulte [las instrucciones sobre cómo configurar RPC](#RPC) si está realizando transacciones con direcciones sancionadas.**
 
@@ -15,11 +16,9 @@ El código fuente de la compilación de la comunidad se puede encontrar en [el g
 La últimas compilaciones de la comunidad deberían estar disponibles en:
 
 * Classic: 
-    * [tornadocash.3th.ws](https://tornadocash.3th.ws) (recomendado)
-    * [tornadocashcommunity.eth.link](https://tornadocashcommunity.eth.link) 
+    * [tornado.ws](https://tornado.ws) 
 * Nova:
-    * [nova.tornadocash.3th.ws](https://nova.tornadocash.3th.ws) (recomendado)
-    * [nova.tornadocashcommunity.eth.link](https://nova.tornadocashcommunity.eth.link) 
+    * [nova.tornado.ws](https://nova.tornado.ws)
 
 ### TOR de la red 
 
@@ -42,17 +41,17 @@ Si no podés acceder a estos enlaces, deberás obtener el hash del contenido IPF
 El enlace IPFS para Classic (tornadocash.eth), por ejemplo, va a tener el siguiente aspecto:
 
 ```
-ipfs://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa
+ipfs://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum
 ```
 
-El hash de contenido de este enlace es `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa`
+El hash de contenido de este enlace es `bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum`
 
 ### Despliegue local de IPFS (recomendado)
 
 * Brave
     * Navegá hacia el enlace IPFS en el navegador
     * Cuando se solicite, seleccioná “Use a Brave local IPFS node" -usar un nodo IPFS local de Brave-.
- 
+
 * Chrome / Firefox
     * Instalar IPFS Desktop
     * Instalar la extensión IPFS Companion ([Chrome](https://chrome.google.com/webstore/detail/ipfs-companion/nibjojkomfdiaoajekhjakgkdhaomnch?hl=es) / [Firefox](https://addons.mozilla.org/es/firefox/addon/ipfs-companion/))
@@ -64,17 +63,15 @@ El hash de contenido de este enlace es `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne
 Toma el hash del contenido, añade un . y a continuación adhiere una de las siguientes puertas de enlace de IPFS:
 
 * `ipfs.dweb.link` 
-    * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.dweb.link
-* `ipfs.tornadocash.is` (puerta de enlace de la comunidad) 
-    * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.tornadocash.is
+    * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.dweb.link
 * `ipfs.cf-ipfs.com` 
-    * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.cf-ipfs.com
- 
+    * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.cf-ipfs.com
+
 
 ## RPC
 
 * Si desea depositar, es posible que deba cambiar su RPC de billetera, ya que la mayoría de los proveedores han censurado los contratos inteligentes. **El proveedor predeterminado de Metamask, Infura junto con Ankr y Alchemy no prohíben las transacciones hacia y desde el protocolo, la gobernanza y el token TORN**.
- 
+
 * Intentá buscar en Chainlist un endpoint (punto final) que funcione, esto podría llevar varios intentos (anotá el ChainID para configurar la red). A continuación se muestra un ejemplo de cómo cambiar el proveedor RPC para MetaMask.
 
 ![](../../../.gitbook/assets/zOwfk4k.gif)

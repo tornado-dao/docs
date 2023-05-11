@@ -1,13 +1,14 @@
 # Tornado Cash после цензуры
 
 Это руководство по использованию Tornado Cash после кризиса 8 августа, когда OFAC решило ввести санкции против организации и смарт-контрактов. Это привело к широко распространенной волне цензуры со стороны поставщиков услуг. В результате пользователи становятся уязвимыми и не могут получить доступ к своим средствам.
- 
+
 ## Версия сообщества
 
-Исходный код сборки сообщества можно найти на официальном [сайте сообщества git](https://development.tornadocash.community/tornadocash/classic-ui). Руководство по аудиту изменений см. в [руководстве Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
+Исходный код сборки сообщества можно найти на официальном [сайте сообщества git](https://git.tornado.ws/tornadocash/classic-ui.git). Руководство по аудиту изменений см. в [руководстве Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
 
-* Текущая версия: **ea97a39**
-* журнал изменений: [#003](https://development.tornadocash.community/tornadocash/classic-ui/pulls/10)
+* Актуальная версия сборки: **e49e3e0**
+* Стабильная версия сборки: **a8c238c**
+* [Журнал изменений](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **См. [Инструкции по настройке RPC](#RPC) при выполнении транзакций с адресами, санкционированными OFAC**.
 
@@ -16,11 +17,9 @@
 Последняя версия сообщества должна быть доступна по адресу:
 
 * Classic: 
-    * [tornadocash.3th.ws](https://tornadocash.3th.ws) (рекомендуется)
-    * [tornadocashcommunity.eth.link](https://tornadocashcommunity.eth.link) 
+    * [tornado.ws](https://tornado.ws) 
 * Nova:
-    * [nova.tornadocash.3th.ws](https://nova.tornadocash.3th.ws) (рекомендуется)
-    * [nova.tornadocashcommunity.eth.link](https://nova.tornadocashcommunity.eth.link) 
+    * [nova.tornado.ws](https://nova.tornado.ws)
 
 
 ### TOR сеть
@@ -45,10 +44,10 @@
 
 Например, ссылка IPFS для Classic (tornadocash.eth) будет выглядеть так:
 ```
-ipfs://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa
+ipfs://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum
 ```
 
-Хэш содержимого этой ссылки: `bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa`.
+Хэш содержимого этой ссылки: `bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum`.
 
 #### Локальное развертывание IPFS (рекомендуется)
 
@@ -66,12 +65,10 @@ ipfs://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa
 
 * Возьмите хеш содержимого и добавьте к нему префикс, за которым следует расширение . к одному из следующих шлюзов IPFS:
     * `ipfs.dweb.link` 
-        * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.dweb.link
-    * `ipfs.tornadocash.is` (шлюз сообщества) 
-        * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.tornadocash.is
+        * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.dweb.link
     * `ipfs.cf-ipfs.com` 
-        * https://bafybeiguelxw5aanwnhvaea5vjhknmcdmwvujne36wgabnkmcbt3563toa.ipfs.cf-ipfs.com
- 
+        * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.cf-ipfs.com
+
 ## RPC
 
 * Если вы хотите внести депозит, вам, возможно, придется изменить RPC вашего кошелька, так как большинство провайдеров подвергают смарт-контракты цензуре. **Поставщик Metamask по умолчанию, Infura, наряду с Ankr и Alchemy, не запрещает транзакции между протоколом, управлением и токеном TORN**.
