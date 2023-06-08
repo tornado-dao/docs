@@ -6,7 +6,7 @@
 * [How does it work?](general/how-does-it-work.md)
 * [TORN](general/token/index.md)
 * [Governance](general/community/governance.md)
-* [Staking](general/token/staking.md)
+* [Locking](general/token/locking.md)
 * [Contributing](general/community/contributing.md)
 
 ## Guides
