@@ -11,6 +11,7 @@ _If you have privacy concerns about using this extension in this tutorial, you [
 For this part you'll need to be able to open .zip files, most operating systems allow this. Head to either the Nova or Classic release page on the community git to download the static files. 
 
 Nova: https://git.tornado.ws/tornadocash/nova-ui-minified/releases
+
 Classic: https://git.tornado.ws/tornadocash/classic-ui/releases
 
 Click the version named zip file download option to download the zip file, as seen below. It should download locally to your machine. 
