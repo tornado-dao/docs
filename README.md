@@ -44,7 +44,7 @@ Since June 2021, the smart contracts **have also been deployed on other side-cha
 
 Until December 2021, governance enabled "anonymity mining" - a mechanism to incentivise proactive usage of selected anonymity sets to compliment pool entropy, allowing depositors to earn the native governance token (**TORN**). 
 
-_See sections_ [_Anonymity mining_](tornado-cash-classic/anonymity-mining.md) _and the_ [_TORN token_](general/torn.md) for more information.
+_See sections_ [_Anonymity mining_](circuits/anonymity-mining) _and the_ [_TORN token_](general/token/index.md) for more information.
 
 **The protocol's native governance token, TORN, allows open and decentralized collaboration to shape the direction of the protocol through voting.**. The community has a strong influence over the evolution of Tornado Cash, it's development and management of the protocol's treasury.
 
@@ -63,7 +63,7 @@ __Please note Tornado Cash Nova has a low relayer count, is in an experimental s
 Tornado Cash is represented by it's community, collaboration is facilitated through the governance contract or Decentralized Autonomous Organisation (DAO). **No singular entity or person controls Tornado Cash.**
 
 All protocol related code is open-source and is published to two independent git instances:
- 
+
 * [Community git](https://git.tornado.ws): store of the latest community maintained repositories
 * [Sanctioned Github](https://github.com/tornadocash): public archive after the OFAC sanctions
 
