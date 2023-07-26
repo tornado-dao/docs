@@ -1,0 +1,30 @@
+{
+    "name": "tornado-docs",
+    "version": "1.0.0",
+    "description": "Documentation for Tornado Cash protocol and services",
+    "main": "empty.js",
+    "scripts": {
+        "prepare": "cd book && npm i -g gitbook-cli && gitbook install",
+        "build": "cd book && gitbook build && cp -R ./_book ../build",
+        "upload:ipfs": "node scripts/ipfsUpload.js",
+        "deploy:ipfs": "npm run build && npm run upload:ipfs"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://git.tornado.ws/tornadocash/docs"
+    },
+    "keywords": [
+        "tornado",
+        "documentation-tornado",
+        "docs"
+    ],
+    "author": "tornadocash",
+    "license": "MIT",
+    "dependencies": {
+        "axios": "^0.21.4",
+        "base-path-converter": "^1.0.2",
+        "dotenv": "^16.3.1",
+        "form-data": "^4.0.0",
+        "recursive-fs": "^2.1.0"
+    }
+}
