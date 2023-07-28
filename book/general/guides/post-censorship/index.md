@@ -12,8 +12,8 @@ This is a guide to using Tornado Cash after the 8th August crisis, when the OFAC
 
 _The source code for the community build can be found on [the offical community git](https://git.tornado.ws/tornadocash/classic-ui). For a tutorial on how to audit the changes [see Micah's guide](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)_.  
 
-* Current build version: **e49e3e0**
-* Stable build version: **a8c238c**
+* Current build version: **50d917a**
+* Stable build version: **50d917a**
 * [Changelog](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**
@@ -49,10 +49,10 @@ To get the IPFS content hash and link from the domain details. Visit the ENS app
 The IPFS link for Classic (tornadocash.eth) for example, will look like:
 
 ```
-ipfs://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum
+ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
 ```
 
-The content hash of this link is `bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum`
+The content hash of this link is `bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy`
 
 
 #### Local IPFS deployment (recommended)
@@ -71,9 +71,11 @@ The content hash of this link is `bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmic
 
 * Take the content hash and prefix it followed by a `.` to one of the following IPFS gateways:
     * `ipfs.dweb.link`
-        * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.dweb.link
+        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.dweb.link
     * `ipfs.cf-ipfs.com`
-        * https://bafybeiezldbnvyjgwevp4cdpu44xwsxxas56jz763jmicojsa6hm3l3rum.ipfs.cf-ipfs.com
+        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.cf-ipfs.com
+    * `hardbin.com`
+        * https://hardbin.com/ipfs/bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
 
 
 ### RPC
