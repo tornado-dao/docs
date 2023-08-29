@@ -6,8 +6,8 @@
 
 Исходный код сборки сообщества можно найти на официальном [сайте сообщества git](https://git.tornado.ws/tornadocash/classic-ui.git). Руководство по аудиту изменений см. в [руководстве Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
 
-* Актуальная версия сборки: **50d917a**
-* Стабильная версия сборки: **50d917a**
+* Актуальная версия сборки: **6137e13**
+* Стабильная версия сборки: **6137e13**
 * [Журнал изменений](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **См. [Инструкции по настройке RPC](#RPC) при выполнении транзакций с адресами, санкционированными OFAC**.
@@ -44,10 +44,10 @@
 
 Например, ссылка IPFS для Classic (tornadocash.eth) будет выглядеть так:
 ```
-ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 ```
 
-Хэш содержимого этой ссылки: `bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy`.
+Хэш содержимого этой ссылки: `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`.
 
 #### Локальное развертывание IPFS (рекомендуется)
 
@@ -65,11 +65,11 @@ ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
 
 * Возьмите хеш содержимого и добавьте к нему префикс, за которым следует расширение . к одному из следующих шлюзов IPFS:
     * `ipfs.dweb.link` 
-        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.dweb.link
+        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
     * `ipfs.cf-ipfs.com` 
-        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.cf-ipfs.com
-    * `hardbin.com`
-        * https://hardbin.com/ipfs/bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+    * `ipfs.io`
+        * https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 
 ## RPC
 

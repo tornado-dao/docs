@@ -12,8 +12,8 @@ This is a guide to using Tornado Cash after the 8th August crisis, when the OFAC
 
 _The source code for the community build can be found on [the offical community git](https://git.tornado.ws/tornadocash/classic-ui). For a tutorial on how to audit the changes [see Micah's guide](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)_.  
 
-* Current build version: **50d917a**
-* Stable build version: **50d917a**
+* Current build version: **6137e13**
+* Stable build version: **6137e13**
 * [Changelog](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**
@@ -49,10 +49,10 @@ To get the IPFS content hash and link from the domain details. Visit the ENS app
 The IPFS link for Classic (tornadocash.eth) for example, will look like:
 
 ```
-ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 ```
 
-The content hash of this link is `bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy`
+The content hash of this link is `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`
 
 
 #### Local IPFS deployment (recommended)
@@ -71,11 +71,11 @@ The content hash of this link is `bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvg
 
 * Take the content hash and prefix it followed by a `.` to one of the following IPFS gateways:
     * `ipfs.dweb.link`
-        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.dweb.link
+        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
     * `ipfs.cf-ipfs.com`
-        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.cf-ipfs.com
-    * `hardbin.com`
-        * https://hardbin.com/ipfs/bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+    * `ipfs.io`
+        * https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 
 
 ### RPC

@@ -6,8 +6,8 @@
 
 社区构建的源代码可以在官方社区 [git 上找到。](https://git.tornado.ws/tornadocash/classic-ui) 有关如何查看更改的教程，请参阅 [Micah 的指南](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)。
 
-* 当前构建版本：**50d917a**
-* 稳定构建版本: **50d917a**
+* 当前构建版本：**6137e13**
+* 稳定构建版本: **6137e13**
 * [更改日志](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **如果使用受制裁的地址进行交易，请参阅 [RPC 配置说明](#RPC)**。
@@ -42,10 +42,10 @@
 
 例如，Classic (tornadocash.eth) 的 IPFS 链接将如下所示：
 ```
-ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 ```
 
-此链接的内容哈希是 `bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy`
+此链接的内容哈希是 `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`
 
 ### 本地 IPFS 部署（推荐）
 
@@ -63,11 +63,11 @@ ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
 
 * 获取内容哈希并为其添加前缀，后跟 `.` 到以下 IPFS 网关之一：
     * `ipfs.dweb.link` 
-        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.dweb.link
+        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
     * `ipfs.cf-ipfs.com` 
-        * https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.cf-ipfs.com
-    * `hardbin.com`
-        * https://hardbin.com/ipfs/bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+    * `ipfs.io`
+        * https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 
 
 ## RPC

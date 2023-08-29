@@ -6,8 +6,8 @@ Esta es una guía para usar Tornado Cash después de la crisis del 8 de agosto, 
 
 El código fuente de la compilación de la comunidad se puede encontrar en [el git oficial de la comunidad](https://git.tornado.ws/tornadocash/classic-ui). Para un tutorial sobre cómo auditar los cambios mirá [la guía de Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
 
--   Versión actual de compilación: **50d917a**
--   Versión de construcción estable: **50d917a**
+-   Versión actual de compilación: **6137e13**
+-   Versión de construcción estable: **6137e13**
 -   [Registro de cambios](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **Consulte [las instrucciones sobre cómo configurar RPC](#RPC) si está realizando transacciones con direcciones sancionadas.**
@@ -42,10 +42,10 @@ Si no podés acceder a estos enlaces, deberás obtener el hash del contenido IPF
 El enlace IPFS para Classic (tornadocash.eth), por ejemplo, va a tener el siguiente aspecto:
 
 ```
-ipfs://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 ```
 
-El hash de contenido de este enlace es `bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy`
+El hash de contenido de este enlace es `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`
 
 ### Despliegue local de IPFS (recomendado)
 
@@ -65,11 +65,11 @@ El hash de contenido de este enlace es `bafybeiebetfka2uede3rwhjovoiyagixe7i44da
 Toma el hash del contenido, añade un . y a continuación adhiere una de las siguientes puertas de enlace de IPFS:
 
 -   `ipfs.dweb.link`
-    -   https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.dweb.link
+    -   https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
 -   `ipfs.cf-ipfs.com`
-    -   https://bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy.ipfs.cf-ipfs.com
--   `hardbin.com`
-    -   https://hardbin.com/ipfs/bafybeiebetfka2uede3rwhjovoiyagixe7i44daigklvgyxxpjtzzzquwy
+    -   https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+-   `ipfs.io`
+    -   https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 
 ## RPC
 
