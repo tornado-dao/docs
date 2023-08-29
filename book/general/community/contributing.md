@@ -1,12 +1,12 @@
 # Contributing
 
-In a Decentralized Autonomous Organization (DAO), community involvement dictates the forward motion of the organization through governance proposals. These requests can often relate to protocol development but can be more abstract to such contexts of remuneration, economic strategising or accelerating funding of public goods.
+In a Decentralized Autonomous Organization (DAO), community involvement dictates the forward motion of the organization through governance proposals. These requests can often relate to protocol development but can be more abstract to such contexts of remuneration, economic strategizing or accelerating funding of public goods.
 
-The Tornado Cash community facilliates discourse for governance and more through the following portals, everyone is welcome: 
+The Tornado Cash community facilitates discourse for governance and more through the following portals, everyone is welcome: 
 
-* [**Community forum**](https://forums.tornadocash.community)
-* [**Community Telegram**](https://t.me/TornadoCashOrg)
-* [**Community Matrix**](https://matrix.tornadocash.community)
+* [**Community forum**](https://forum.tornado.ws)
+* [**Community Telegram**](https://t.me/TornadoOfficial)
+* [**Community Matrix**](https://element.tornadocash.social)
 * [**Community Twitter**](https://twitter.com/TornadoCashOrg)
 
 _For more information see the section on_ [_Governance_](governance.md).
