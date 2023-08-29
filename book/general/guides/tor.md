@@ -16,19 +16,19 @@ Then, run it.
 
 First, search for `about:config` on your URL navigation bar.
 
-![](../../.gitbook/assets/aboutconfig.png)
+![](../../.gitbook/assets/about-config-in-tor.png)
 
 Then, accept the caution message by clicking on `Accept the Risk and Continue`.
 
-![](../../.gitbook/assets/aboutconfig2.png)
+![](../../.gitbook/assets/about-config-tor-accept-risk.png)
 
 Search for `wasm` and turn `javascript.options.wasm` on true.
 
-![](../../.gitbook/assets/wasm.png)
+![](../../.gitbook/assets/tor-config-enable-wasm.png)
 
 Search for `indexedDB` and turn `dom.indexedDB.logging.details` and `dom.indexedDB.logging.enabled` on true
 
-![](/.gitbook/assets/indexeddb.png)
+![](../../.gitbook/assets/tor-config-enable-indexed-db.png)
 
 ### Step **#3 -** Install Metamask
 
@@ -36,23 +36,23 @@ Go there: [https://metamask.io/download/](https://metamask.io/download/)
 
 First, click on `Install Metamask for Firefox`.
 
-![](/.gitbook/assets/metamaskhome.png)
+![](../../.gitbook/assets/metamask-install-firefox-and-tor.png)
 
 Click on `Add`.
 
-![](/.gitbook/assets/addmetamask.png)
+![](../../.gitbook/assets/metamask-extension-add-firefox-and-tor.png)
 
 Allow addons.mozilla.org to install an add-on by clicking on `Continue to Installation`.
 
-![](/.gitbook/assets/downloadinstall.png)
+![](../../.gitbook/assets/metamask-extension-download-and-install.png)
 
-Confirm that you allow this extention to run in Private Windows, then click on `Okay`.
+Confirm that you allow this extension to run in Private Windows, then click on `Okay`.
 
-![](/.gitbook/assets/allowprivateclickokay.png)
+![](../../.gitbook/assets/metamask-extension-allow-in-private-tabs.png)
 
 Then, you can add Metamask to your toolbar, by doing a right click on it and dragging Metamask icon to your toolbar.
 
-![](</.gitbook/assets/metamaskicon(1).gif>)
+![](<../../.gitbook/assets/metamask-add-extension-icon-to-browser.gif>)
 
 ### Step **#4 - Enjoy your privacy** 
 
