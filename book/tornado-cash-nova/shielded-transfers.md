@@ -4,7 +4,7 @@ One of the specificity of Tornado Cash Nova is the introduction of shielded tran
 
 In Tornado Cash Classic in order to transfer the custody of deposited funds, tokens needed to be withdrawn first. With Nova, you will be able to transfer a chosen amount of your shielded balance (not necessarily all of it) to another address without needing to withdraw them from the pool.
 
-![](https://i.imgur.com/cf99tOn.gif)
+![Transfer process](../.gitbook/assets/nova-site-transfer-eth-to-other-shielded-address.gif)
 
 These shielded transfers can be made to any address of your choice, as long as this address is shielded (i.e. already registered to Tornado Cash Nova pool).
 

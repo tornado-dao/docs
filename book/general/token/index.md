@@ -18,7 +18,7 @@ The [early adopter addresses](https://github.com/tornadocash/airdrop/blob/master
 
 The airdropped amount depended on a users’ deposit size and age, larger deposits and older deposits would have a greater allocation. Multipliers for deposit size are logarithmic:
 
-![](../../.gitbook/assets/1-ogfrad8p3gez14zh4jndiq-2x.png)
+![](../../.gitbook/assets/TORN-token-airdrop-reward-multipliers.png)
 
 So that a larger deposits like 100 ETH only got twice as many tokens as a 1 ETH deposit, the multiplier aspired to reduce any skews by focusing on proactive usage and not purely volume. 
 

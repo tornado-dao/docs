@@ -1,6 +1,6 @@
 # Introduction to Tornado Cash
 
-![](/.gitbook/assets/tornado-banner.png)
+![Tornado Cash banner](./.gitbook/assets/tornado-banner.png)
 
 {% hint style="danger" %}
 *Tornado Cash was sanctioned by the US Treasury on 08/08/2022, making it illegal for US citizens to interact with the core and governance contracts.*
@@ -12,7 +12,7 @@ Therefore, nobody - including the original developers - can modify or inhibit th
 
 ## How is anonymity achieved?
 
-Tornado Cash achives anonymity by breaking the on-chain link between source and destination addresses through "anonymity pools". These are immutable smart contracts that accepts fixed denominations of a currency, acting as what is known as a mix network. Although anonymity is only obtained with use of a "relayer", which acts as a withdrawal proxy to mask the link between destination and source addresses. 
+Tornado Cash achieves anonymity by breaking the on-chain link between source and destination addresses through "anonymity pools". These are immutable smart contracts that accepts fixed denominations of a currency, acting as what is known as a mix network. Although anonymity is only obtained with use of a "relayer", which acts as a withdrawal proxy to mask the link between destination and source addresses. 
 
 Learn more about [_How does Tornado Cash work?_](general/how-does-it-work.md) and [Tips to remain anonymous](general/guides/opsec.md).
 

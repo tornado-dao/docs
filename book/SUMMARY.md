@@ -7,6 +7,7 @@
 * [TORN](general/token/index.md)
 * [Governance](general/community/governance.md)
 * [Staking](general/token/staking.md)
+* [Anonymity Mining](general/token/anonymity-mining.md)
 * [Contributing](general/community/contributing.md)
 
 ## Guides

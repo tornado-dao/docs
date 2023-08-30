@@ -8,13 +8,13 @@ The great novelty compared to traditional Tornado Cash pools is that **deposited
 
 Therefore, if you want to put 0.4 ETH in the pool, you can do it all at once rather than making four separate transactions with the traditional 0.1 ETH pool.
 
-![](https://i.imgur.com/rqmzdgG.gif)
+![Deposit process](../.gitbook/assets/nova-site-deposit-process.gif)
 
 ### How does it work? 
 
 #### **The first deposit 💰**
 
-* The first step is to log in Tornado Cash Nova through a Metamask account.
+* The first step is to log in Tornado Cash Nova through a MetaMask account.
 * Your account is not set yet (button `Set up account` available on the top right corner). To set up your account, you can either:
   * **Click on `Set up account`**: your logged-in address will be registered to Nova without needing to deposit any tokens. This action will enable you to receive transfers or deposits within the pool from any another address.
   * **Choose your logged-in address as a recepient address**: by depositing tokens into the pool, your account (with its shielded address & shielded key) will be automatically created. The deposited funds will come top up your shielded balance.

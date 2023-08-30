@@ -32,7 +32,7 @@ Go to the `Voting` route of the application, look to the top of the page under t
 
 Approve the locked amount for the governance contract to transfer your tokens by clicking on the `Approve` button. Once the approve is confirmed, either by signing a message or making an approval transaction - click `Lock` to initiate the transaction to deposit. Confirm the transaction in your wallet and wait for confirmation to see the updated balance.
 
-![](../../.gitbook/assets/how-to-lock(stake).png)
+![](../../.gitbook/assets/how-to-lock-or-stake.png)
 
 Individuals should take time to review the matters they are voting on, as given the open nature of the organization - **the code execution could be malicious** - or may just simply be against their opinion. Proposals are encouraged to be discussed on the forums before being deployed. Review the discription, subject matter and forum thread before voting. 
 

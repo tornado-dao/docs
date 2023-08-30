@@ -25,7 +25,7 @@ As mentioned above, the process to lock TORN tokens has remained unchanged.
 * Once the approval is confirmed, you can chose the amount of token to lock, then click on **`Lock`**
 * All you have to do after that is to confirm the transaction in your wallet & wait for the confirmation to come through
 
-![](../../.gitbook/assets/how-to-lock(stake).png)
+![](../../.gitbook/assets/how-to-lock-or-stake.png)
 
 ### How to claim your staking reward?
 
