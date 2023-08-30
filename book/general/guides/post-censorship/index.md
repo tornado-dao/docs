@@ -12,8 +12,8 @@ This is a guide to using Tornado Cash after the 8th August crisis, when the OFAC
 
 _The source code for the community build can be found on [the offical community git](https://git.tornado.ws/tornadocash/classic-ui). For a tutorial on how to audit the changes [see Micah's guide](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)_.  
 
-* Current build version: **6137e13**
-* Stable build version: **6137e13**
+* Current build version: **023c463**
+* Stable build version: **023c463**
 * [Changelog](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**
@@ -32,12 +32,7 @@ The latest community builds are available at:
 
 **Browser history must be enabled when using TOR browser for event caching**.
 
-It is now possible to access the builds via onion hidden services with the community resolver (3th.ws), if there is no response see the [network status page](https://status.torproject.org/) for possible disruption.
-
-* [onion.tornadocash.3th.ws](https://onion.tornadocash.3th.ws)
-    * [h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion](https://h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion/)
-* [onion.nova.tornadocash.3th.ws](https://onion.nova.tornadocash.3th.ws)
-    * [tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion](https://tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion)
+How to use Tornado site via Tor: [guide](../tor.md).
 
 #### IPFS details
 
@@ -49,10 +44,10 @@ To get the IPFS content hash and link from the domain details. Visit the ENS app
 The IPFS link for Classic (tornadocash.eth) for example, will look like:
 
 ```
-ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+ipfs://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 ```
 
-The content hash of this link is `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`
+The content hash of this link is `bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu`
 
 
 #### Local IPFS deployment (recommended)
@@ -71,11 +66,11 @@ The content hash of this link is `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4th
 
 * Take the content hash and prefix it followed by a `.` to one of the following IPFS gateways:
     * `ipfs.dweb.link`
-        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
+        * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.dweb.link
     * `ipfs.cf-ipfs.com`
-        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+        * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.cf-ipfs.com
     * `ipfs.io`
-        * https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+        * https://ipfs.io/ipfs/bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 
 
 ### RPC
@@ -87,7 +82,7 @@ The content hash of this link is `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4th
 --------
 
 
-* If you want to deposit you may have to change your wallet RPC, as most providers have censored the smart contracts. **The default provider of Metamask, Infura along with Ankr and Alchemy do not prohibit transactions to and from the protocol, governance and the TORN token**. 
+* If you want to deposit you may have to change your wallet RPC, as most providers have censored the smart contracts. **The default provider of Metamask, Infura along with Ankr and Alchemy currently do not prohibit transactions to and from the protocol, governance and the TORN token**. 
 
 * Try searching for an alternative working endpoint on [Chainlist](https://chainlist.org/), which could take multiple attempts (take note of the ChainID for network configuration). An example of how to change your RPC provider for MetaMask is shown below. 
 
@@ -105,7 +100,7 @@ The content hash of this link is `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4th
 
 ![](../../../.gitbook/assets/dE13HsA.png)
 
-* Then you are freely able to withdraw, deposit, stake or participate in decentralised governance like nothing ever happened.
+* Then you are freely able to withdraw, deposit, stake or participate in decentralized governance like nothing ever happened.
 
 ## FAQ 
 

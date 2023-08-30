@@ -6,8 +6,8 @@ Esta es una guía para usar Tornado Cash después de la crisis del 8 de agosto, 
 
 El código fuente de la compilación de la comunidad se puede encontrar en [el git oficial de la comunidad](https://git.tornado.ws/tornadocash/classic-ui). Para un tutorial sobre cómo auditar los cambios mirá [la guía de Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
 
--   Versión actual de compilación: **6137e13**
--   Versión de construcción estable: **6137e13**
+-   Versión actual de compilación: **023c463**
+-   Versión de construcción estable: **023c463**
 -   [Registro de cambios](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **Consulte [las instrucciones sobre cómo configurar RPC](#RPC) si está realizando transacciones con direcciones sancionadas.**
@@ -25,12 +25,7 @@ La últimas compilaciones de la comunidad deberían estar disponibles en:
 
 **El historial del navegador debe estar habilitado al usar el navegador TOR para el almacenamiento en caché de eventos**.
 
-Ahora es posible acceder a las compilaciones a través de los servicios ocultos de cebolla con el solucionador de la comunidad (3th.ws), si no hay respuesta, consulte la [página de estado de la red](https://status.torproject.org) para posibles interrupciones.
-
--   [onion.tornadocash.3th.ws](https://onion.tornadocash.3th.ws)
-    -   [h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion](https://h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion/)
--   [onion.nova.tornadocash.3th.ws](https://onion.nova.tornadocash.3th.ws)
-    -   [tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion](https://tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion)
+Cómo utilizar el sitio Tornado a través de Tor: [guía](../tor.md).
 
 ### Detalles de IPFS
 
@@ -42,10 +37,10 @@ Si no podés acceder a estos enlaces, deberás obtener el hash del contenido IPF
 El enlace IPFS para Classic (tornadocash.eth), por ejemplo, va a tener el siguiente aspecto:
 
 ```
-ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+ipfs://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 ```
 
-El hash de contenido de este enlace es `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`
+El hash de contenido de este enlace es `bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu`
 
 ### Despliegue local de IPFS (recomendado)
 
@@ -65,11 +60,11 @@ El hash de contenido de este enlace es `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoip
 Toma el hash del contenido, añade un . y a continuación adhiere una de las siguientes puertas de enlace de IPFS:
 
 -   `ipfs.dweb.link`
-    -   https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
+    -   https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.dweb.link
 -   `ipfs.cf-ipfs.com`
-    -   https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+    -   https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.cf-ipfs.com
 -   `ipfs.io`
-    -   https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+    -   https://ipfs.io/ipfs/bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 
 ## RPC
 

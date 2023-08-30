@@ -6,8 +6,8 @@
 
 Исходный код сборки сообщества можно найти на официальном [сайте сообщества git](https://git.tornado.ws/tornadocash/classic-ui.git). Руководство по аудиту изменений см. в [руководстве Micah](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj).
 
-* Актуальная версия сборки: **6137e13**
-* Стабильная версия сборки: **6137e13**
+* Актуальная версия сборки: **023c463**
+* Стабильная версия сборки: **023c463**
 * [Журнал изменений](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **См. [Инструкции по настройке RPC](#RPC) при выполнении транзакций с адресами, санкционированными OFAC**.
@@ -26,12 +26,7 @@
 
 **История браузера должна быть включена при использовании браузера TOR для кэширования событий**.
 
-Теперь можно получить доступ через скрытые сервисы onion с помощью распознавателя сообщества (3th.ws), если нет ответа, см. [страницу состояния сети](https://status.torproject.org/) для возможных сбоев.
-
-* [onion.tornadocash.3th.ws](https://onion.tornadocash.3th.ws)
-    * [h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion](https://h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion/)
-* [onion.nova.tornadocash.3th.ws](https://onion.nova.tornadocash.3th.ws)
-    * [tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion](https://tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion)
+Как работать с сайтом Tornado через Tor: [полный гайд](../tor.md).
 
 
 ### IPFS подробности
@@ -44,10 +39,10 @@
 
 Например, ссылка IPFS для Classic (tornadocash.eth) будет выглядеть так:
 ```
-ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+ipfs://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 ```
 
-Хэш содержимого этой ссылки: `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`.
+Хэш содержимого этой ссылки: `bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu`.
 
 #### Локальное развертывание IPFS (рекомендуется)
 
@@ -63,13 +58,13 @@ ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 
 #### Проверка и использование шлюза IPFS
 
-* Возьмите хеш содержимого и добавьте к нему префикс, за которым следует расширение . к одному из следующих шлюзов IPFS:
+* Возьмите хеш содержимого и добавьте к нему префикс, за которым следует расширение, в одном из следующих шлюзов IPFS:
     * `ipfs.dweb.link` 
-        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
+        * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.dweb.link
     * `ipfs.cf-ipfs.com` 
-        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+        * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.cf-ipfs.com
     * `ipfs.io`
-        * https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+        * https://ipfs.io/ipfs/bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 
 ## RPC
 

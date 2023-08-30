@@ -6,8 +6,8 @@
 
 社区构建的源代码可以在官方社区 [git 上找到。](https://git.tornado.ws/tornadocash/classic-ui) 有关如何查看更改的教程，请参阅 [Micah 的指南](https://notes.ethereum.org/@GW1ZUbNKR5iRjjKYx6_dJQ/Bk8zsJ9xj)。
 
-* 当前构建版本：**6137e13**
-* 稳定构建版本: **6137e13**
+* 当前构建版本：**023c463**
+* 稳定构建版本: **023c463**
 * [更改日志](https://git.tornado.ws/tornadocash/classic-ui/commits/branch/master)
 
 **如果使用受制裁的地址进行交易，请参阅 [RPC 配置说明](#RPC)**。
@@ -25,12 +25,7 @@
 
 **如果您使用的是 TOR 浏览器，请启用浏览器历史记录，否则事件将不会被缓存。**
 
-现在可以使用社区解析器 (3th.ws) 通过洋葱隐藏服务访问构建，如果没有响应，请查看 [网络状态页面](https://status.torproject.org/) 以了解可能的中断。
-
-* [onion.tornadocash.3th.ws](https://onion.tornadocash.3th.ws)
-    * [h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion](https://h76qqhctmyehsaoazm7fqtncitt3vrdixoshwhuu7vpgzh3mld7dt2qd.onion/)
-* [onion.nova.tornadocash.3th.ws](https://onion.nova.tornadocash.3th.ws)
-    * [tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion](https://tytltckkqi3g6djjmiaorobu5jgshgwpdqelgmdcabnp2l7whj6sdhid.onion)
+如何通过 Tor 使用 Tornado 站点：[指南](../tor.md)。
 
 ### IPFS 详情
 
@@ -42,10 +37,10 @@
 
 例如，Classic (tornadocash.eth) 的 IPFS 链接将如下所示：
 ```
-ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+ipfs://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 ```
 
-此链接的内容哈希是 `bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu`
+此链接的内容哈希是 `bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu`
 
 ### 本地 IPFS 部署（推荐）
 
@@ -63,11 +58,11 @@ ipfs://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
 
 * 获取内容哈希并为其添加前缀，后跟 `.` 到以下 IPFS 网关之一：
     * `ipfs.dweb.link` 
-        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.dweb.link
+        * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.dweb.link
     * `ipfs.cf-ipfs.com` 
-        * https://bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu.ipfs.cf-ipfs.com
+        * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.cf-ipfs.com
     * `ipfs.io`
-        * https://ipfs.io/ipfs/bafybeiftkuzmuwok2vdxyex5twmzzkq6su7hoipj3j4thvftud4263dbcu
+        * https://ipfs.io/ipfs/bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
 
 
 ## RPC
