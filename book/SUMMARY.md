@@ -14,7 +14,6 @@
 
 * [Post-censorship](general/guides/post-censorship/index.md)
   * [RU](general/guides/post-censorship/ru.md)
-  * [ES](general/guides/post-censorship/es.md)
   * [ZH](general/guides/post-censorship/zh.md)
 * [How to become a relayer?](general/guides/relayer.md)
 * [Local UI deployment](general/guides/local-ui.md)
