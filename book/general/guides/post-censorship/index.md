@@ -18,14 +18,14 @@ _The source code for the community build can be found on [the offical community 
 
 **See [instructions on RPC configuration](#RPC) if transacting with sanctioned addresses**
 
-#### ENS resolvers
-
 The latest community builds are available at:
 
 * Classic:
     * [tornado.ws](https://tornado.ws) 
+    * [ipfs.io/ipns/tornadocash.eth](https://ipfs.io/ipns/tornadocash.eth/)
 * Nova:
     * [nova.tornado.ws](https://nova.tornado.ws)
+    * [ipfs.io/ipns/nova.tornadocash.eth](https://ipfs.io/ipns/nova.tornadocash.eth/)
 
 
 #### TOR network
@@ -33,6 +33,8 @@ The latest community builds are available at:
 **Browser history must be enabled when using TOR browser for event caching**.
 
 How to use Tornado site via Tor: [guide](../tor.md).
+
+
 
 #### IPFS details
 
@@ -71,6 +73,15 @@ The content hash of this link is `bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsb
         * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.cf-ipfs.com
     * `ipfs.io`
         * https://ipfs.io/ipfs/bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
+
+
+
+#### Decentralized sources
+
+All sources (code) of Tornado Cash are also decentralized after [proposal #30](https://tornado.ws/governance/30) and have ENS domains with IPFS contenthash. 
+Full guide available at ENS domain [sources.tornadocash.eth](https://app.ens.domains/sources.tornadocash.eth), actual IPFS hash: `bafybeia2s5em2xypmtdifuyj62xwgveujygs4vzoqhbqd2um45wbdxxb6u`.
+
+Gateway (direct link): https://ipfs.io/ipfs/bafybeia2s5em2xypmtdifuyj62xwgveujygs4vzoqhbqd2um45wbdxxb6u
 
 
 ### RPC

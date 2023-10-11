@@ -12,14 +12,14 @@
 
 **如果使用受制裁的地址进行交易，请参阅 [RPC 配置说明](#RPC)**。
 
-### ENS 内容
-
 最新的社区版本应在以下位置提供：
 
-* Classic: 
+* Classic:
     * [tornado.ws](https://tornado.ws) 
+    * [ipfs.io/ipns/tornadocash.eth](https://ipfs.io/ipns/tornadocash.eth/)
 * Nova:
     * [nova.tornado.ws](https://nova.tornado.ws)
+    * [ipfs.io/ipns/nova.tornadocash.eth](https://ipfs.io/ipns/nova.tornadocash.eth/)
 
 ### TOR 网络
 
@@ -63,6 +63,10 @@ ipfs://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
         * https://bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu.ipfs.cf-ipfs.com
     * `ipfs.io`
         * https://ipfs.io/ipfs/bafybeib4rg5gx7plrvzasrrqa3tcb3tnzm2goxhteaxsbem6hjpzsgihbu
+
+### 分散来源
+
+Tornado Cash 的所有来源（代码）在 [提案 #30](https://tornado.ws/governance/30) 之后也是去中心化的，并且具有带有 IPFS contenthash 的 ENS 域。 完整指南可在 ENS 域 [sources.tornadocash.eth](https://app.ens.domains/sources.tornadocash.eth) 获取，实际 IPFS 哈希：`bafybeia2s5em2xypmtdifuyj62xwgveujygs4vzoqhbqd2um45wbdxxb6u`。 网关（直接链接）：https://ipfs.io/ipfs/bafybeia2s5em2xypmtdifuyj62xwgveujygs4vzoqhbqd2um45wbdxxb6u
 
 
 ## RPC
